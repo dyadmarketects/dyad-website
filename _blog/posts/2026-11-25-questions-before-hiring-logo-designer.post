@@ -6,7 +6,7 @@
   "slug": "questions-before-hiring-logo-designer",
   "target_query": "questions to ask a logo designer",
   "date": "2026-11-25",
-  "updated": "2026-11-25",
+  "updated": "2026-12-03",
   "service": "branding-logo-design",
   "tags": ["Branding", "Logo design", "Hiring a designer", "Small business", "Albuquerque", "New Mexico"],
   "image": "images/blog/questions-before-hiring-logo-designer-card.webp",
@@ -101,7 +101,11 @@
 
 <h2>What a good result feels like</h2>
 
-<p>When the process works, the logo doesn't just look good in a presentation. Your team gets behind it. After Gorman Industries rolled out its refined logo, the company put it this way:</p>
+<p>When the process works, the logo doesn't just look good in a presentation. Your team gets behind it. Here's where Gorman Industries started and where it ended up:</p>
+
+[[compare before="images/work/gorman/before-logo.webp" after="images/work/gorman/after-logo.webp" alt="The Gorman Industries logo" caption="The Gorman Industries logo before and after the refinement. Drag to compare." before_label="Before" after_label="After"]]
+
+<p>After the rollout, the company put it this way:</p>
 
 <blockquote>
   <p>"The rollout of the new logo to our employees went really well. Everyone loves it!!"</p>

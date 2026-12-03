@@ -107,7 +107,7 @@ dict(
     description="How DYAD Marketects realigned Gorman Industries, an Albuquerque HVAC supplier since 1950, with a refined logo, brand standards guide and a new website design.",
     service="branding-logo-design",
     date="2026-11-02",
-    updated="2026-11-02",
+    updated="2026-12-03",
     image="images/gorman-website-card.webp",
     image_alt="The refined Gorman Industries logo and website design for the Albuquerque HVAC supplier",
     tags=["Rebrand", "Logo Refinement", "Brand Standards", "Website Design"],
@@ -117,9 +117,13 @@ dict(
     after_label="The realigned logo",
     compare_alt="Gorman Industries logo",
     videos=[],
-    gallery_kicker="From the brand standards",
+    gallery_kicker="Before DYAD, then the brand standards",
     gallery_wide=True,
     gallery=[
+        dict(src="images/work/gorman/before-website-footer.webp", w=1600, h=900, alt="The lower half of Gorman Industries' old homepage, with rebate notices, a blue attention contractors box and a Like Us on Facebook banner",
+             caption="Before: the bottom of the old homepage, packed with notices, links and banners."),
+        dict(src="images/work/gorman/before-sheet-metal.webp", w=1600, h=900, alt="Gorman Industries' old sheet metal page with the chrome logo, tab navigation and side by side ductwork photos",
+             caption="Before: the old sheet metal page, with the chrome logo and tab navigation used across the site."),
         dict(src="images/work/gorman/concept.webp", w=1600, h=900, alt="Gorman Industries logo concept board showing the G.I. ductwork mark, the sun for heating, the mountain line for cooling and the italic wordmark",
              caption="The concept: an italic wordmark for airflow, a G.I. mark built like ductwork, the sun for heating and the mountains for cooling."),
         dict(src="images/work/gorman/palette.webp", w=1600, h=900, alt="Gorman Industries color palette: Heated red, Cooled cyan, Trusted navy, Clean white and Equipped amber",
@@ -143,6 +147,9 @@ dict(
 <p>Gorman Industries is an HVAC supplier in Albuquerque, New Mexico. Since 1950 it has built a trusted reputation through knowledgeable service, strong relationships and dependable support for the state's HVAC professionals.</p>
 <p>That trust was the asset to protect. Customers already knew Gorman. The brand just didn't look as professional and consistent as the company actually is.</p>
 
+<h2>Where Gorman started</h2>
+<p>Before DYAD came in, Gorman's website was a narrow, fixed-width page with a chrome-effect logo, a row of small tab buttons and a homepage stacked with sale notices, rebate links and announcements, some dating back to 2018. Everything a contractor needed was in there somewhere. It just took digging, and none of it looked like a supplier with 75 years of know-how.</p>
+
 <h2>Realign, not rebrand</h2>
 <p>We started with a brand and competitor assessment to see what was working, what was holding the brand back and how it compared to the market. The answer wasn't a new company identity. It was an optimization of the one Gorman already had, so its digital and physical presence could keep up with the next generation of growth while staying true to 75 years of history.</p>
 <p>If you're weighing the same decision, we wrote a whole post on it: <a href="/blog/rebrand-or-refresh-logo-albuquerque">should you rebrand or refresh your logo</a>.</p>
@@ -163,6 +170,7 @@ dict(
 
 <h2>A website built to work</h2>
 <p>The website strategy came down to two words: ease of use, and new business. The homepage design leads with Gorman's story as a locally owned HVAC supplier, then gets contractors straight to what they need, from equipment categories to quotes and contact.</p>
+[[compare before="images/work/gorman/before-website.webp" after="images/work/gorman/website.webp" alt="The top of the Gorman Industries homepage" caption="The Gorman Industries homepage before DYAD, and the new homepage design. Drag to compare." before_label="Before DYAD" after_label="New design"]]
 
 <h2>What they said</h2>
 <blockquote><p>&ldquo;The rollout of the new logo to our employees went really well. Everyone loves it!!&rdquo;</p><cite>Gorman Industries, Albuquerque, NM</cite></blockquote>
