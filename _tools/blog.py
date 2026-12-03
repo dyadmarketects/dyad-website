@@ -696,7 +696,7 @@ def build_work():
 {work_fx_sim(w)}<article class="post">
   {tldr}
   <div class="body">
-{w['body'].replace('[[reel]]', work_reel(w))}
+{re.sub(r'\[\[compare\s+(.*?)\]\]', lambda mm: compare_html(mm, 'work.py'), w['body'].replace('[[reel]]', work_reel(w)))}
   </div>
 </article>
 {work_gallery(w)}{work_screens(w)}{('<section class="cs-wide" aria-label="Before and after"><div class="kicker">Before and after</div>' + cmp_html + '</section>') if cmp_html else ''}
