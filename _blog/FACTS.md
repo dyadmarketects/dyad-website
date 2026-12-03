@@ -3,7 +3,7 @@
 Only use facts from this file, the homepage (`index.html`) and the service pages. Vince can add new lines here anytime (new projects, results, credentials) and future posts will use them. When in doubt, leave the fact out instead of stretching it.
 
 ## Studio
-- DYAD Marketects (also "DYAD Grow", dyadgrow.com) is a branding, web design and marketing studio in Albuquerque, New Mexico, founded in 2026 by Vincent King (Vince).
+- DYAD Marketects (also "DYAD Grow", dyadgrow.com) is a branding, web design and marketing studio in Albuquerque, New Mexico, founded in 2026 by Vincent King (Vince). Legal name: Dyad Marketects, LLC.
 - DYAD stands for Duality Yields Agile Development: creative work and data driven strategy treated as one system. Slogan: "Premium design. Human touch."
 - DYAD Marketects is not affiliated with the Dyad AI app builder or with Dyna-Gro plant nutrients.
 - The 20+ years of experience is Vince's personal experience (immersive media, 3D animation, graphic design and digital marketing), not the studio's age.
