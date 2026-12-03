@@ -14,6 +14,91 @@ The newest case study goes first; /work lists them in this order.
 
 WORK = [
 dict(
+    slug="dsi-nmtie-2026",
+    client="DSI at NMTIE 2026",
+    title='DSI at NMTIE 2026: a high school gym you could <span class="script">walk into</span>',
+    plain_title="DSI at NMTIE 2026: a high school gym you could walk into",
+    seo_title="Immersive LED Trade Show Booth Case Study | DSI at NMTIE",
+    description="How Vince led DSI's NMTIE 2026 booth: vendor sponsors, logistics, power planning and a walk-in LED gym built in 3 days for $15, from planning to tear down.",
+    service="video-photo-production",
+    date="2026-12-02",
+    updated="2026-12-02",
+    image="images/dsi-nmtie-card.webp",
+    image_alt="Attendees at the DSI booth at NMTIE 2026, in front of a walk-in LED room showing a 3D high school gym on its walls and floor",
+    tags=["Immersive Media", "3D Animation", "Event Strategy", "Digital Signage"],
+    videos=[
+        dict(kind="tall", inline=True, src="videos/dsi-nmtie-immersion-edit.mp4", poster="images/work/dsi-nmtie/edit-poster.webp", w=720, h=900,
+             label="Immersion doesn't start with content: the DSI NMTIE 2026 booth from planning to tear down",
+             caption="The whole project in 73 seconds, from the floor plan to tear down."),
+        dict(kind="film", src="videos/dsi-nmtie-led-gym.mp4", poster="images/work/dsi-nmtie/led-gym-poster.webp", w=1280, h=720,
+             label="The 3D gym running on the walk-in LED room at NMTIE 2026"),
+        dict(kind="tall", src="videos/dsi-nmtie-mapping-test.mp4", poster="images/work/dsi-nmtie/mapping-test-poster.webp", w=540, h=960,
+             label="A numbered test pattern lining up every LED panel on the walls and floor"),
+        dict(kind="film", src="videos/dsi-nmtie-flythrough.mp4", poster="images/work/dsi-nmtie/flythrough-poster.webp", w=1248, h=528,
+             label="The rendered gym flythrough before it was mapped onto the LED room"),
+        dict(kind="tall", src="videos/dsi-nmtie-led-poster.mp4", poster="images/work/dsi-nmtie/led-poster-poster.webp", w=416, h=1248,
+             label="LED poster content with 3D product models turning in front of the headline"),
+    ],
+    gallery_kicker="Behind the booth",
+    gallery=[
+        dict(src="images/work/dsi-nmtie/floor-plan.webp", w=1600, h=1106, alt="To-scale floor plan of DSI booths 55 to 57 at NMTIE 2026 with every device numbered and an electrical power key",
+             caption="The to-scale floor plan: every device numbered, with its power draw in the key."),
+        dict(src="images/work/dsi-nmtie/vendor-email.webp", w=700, h=980, alt="The top of DSI's NMTIE 2026 vendor email: Showcase your tech at New Mexico's biggest EdTech Expo 2026",
+             caption="The vendor email that kicked off sponsorships, with event details and FAQs."),
+        dict(src="images/work/dsi-nmtie/team.webp", w=1400, h=1050, alt="Three members of the build team standing inside the dark LED room before it was switched on",
+             caption="The LED room built and waiting to be mapped."),
+        dict(src="images/work/dsi-nmtie/printer-3d-model.webp", w=700, h=900, alt="3D model of a Konica Minolta multifunction printer made from photos of the real machine",
+             caption="A 3D model made from photos of the real printer, used in the LED poster content."),
+        dict(src="images/work/dsi-nmtie/gym-wide.webp", w=1400, h=1050, alt="The 3D high school gym stitched across the LED room's two walls and floor",
+             caption="Two walls and a floor, one continuous gym."),
+        dict(src="images/work/dsi-nmtie/printer-on-floor.webp", w=900, h=1200, alt="A Konica Minolta bizhub printer and a stand-mounted touchscreen on the LED floor",
+             caption="Product demos staged right on the court."),
+        dict(src="images/work/dsi-nmtie/crowd.webp", w=1400, h=1050, alt="A busy expo floor at the DSI booth with interactive whiteboards and an LED poster",
+             caption="Expo day at booths 55 to 57."),
+        dict(src="images/work/dsi-nmtie/opening-remarks.webp", w=900, h=1200, alt="Vince and DSI's lead sales executive delivering the DSI introduction on the NMTIE stage",
+             caption="Opening the show with DSI's lead sales executive."),
+    ],
+    summary=[
+        "As DSI's Marketing Manager, Vince led DSI's three-booth showcase at NMTIE 2026, New Mexico's largest annual EdTech expo.",
+        "He funded it with trades and vendor sponsorships, planned power for every device and built a walk-in LED gym, 10 ft tall with an LED floor.",
+        "He built the 3D gym content himself in 3 days for $15, using about 2 hours of hands-on time and an AI-assisted render farm.",
+    ],
+    body="""
+<h2>The project</h2>
+<p>NMTIE (New Mexico Technology in Education) brings K-12 and higher education technology leaders from across the state to Isleta Resort &amp; Casino in Albuquerque. DSI (Document Solutions, Inc.) took three booths at the exhibit entry for NMTIE 2026, November 11 to 13.</p>
+<p>As DSI's Marketing Manager, Vince led the whole thing: registration, funding, vendors, logistics, content, the booth build, the show itself and the breakdown. The goal was a booth built to be unlike anything else on the expo floor.</p>
+[[reel]]
+<h2>Immersion doesn't start with content</h2>
+<p>The walk-in LED gym is what people remember. Getting there took a long list of decisions most visitors never see.</p>
+
+<h3>Funding: trades, sponsors and exclusivity</h3>
+<ul>
+<li><strong>Trades.</strong> Vince traded DSI services to the conference, including digital signage and content creation, printing and printer rental on site, and reprographics before the event, in exchange for lower registration fees.</li>
+<li><strong>Sponsors.</strong> He recruited manufacturers from across the country to support the product demos and sponsor part of the registration, and presented the value of joining in a branded, personalized vendor email.</li>
+<li><strong>Exclusivity.</strong> Each vendor got a top-tier interactive display for their products and was the only manufacturer of its product type at the booth, so nobody was competing with the brand next to them.</li>
+<li><strong>Extra value.</strong> He worked with the conference coordinators so top sponsors could host hour-long breakout workshops with attendees, and made sure every vendor got drink tickets after the show as a thank you.</li>
+</ul>
+
+<h3>Planning: a floor plan with the power math done</h3>
+<p>Before anything shipped, Vince drew a to-scale floor plan of the 30 ft booth with every device numbered, from the LED room to the interactive whiteboards, printers, copiers, phones and LED posters, plus the power each one draws. That included extra outlets so every vendor could charge a laptop. He also coordinated transport for all of the hardware and supplied DSI branding and amenities for the vendors.</p>
+
+<h3>The build: an LED room with an LED floor</h3>
+<p>Working with the LED vendor, Vince planned a walk-in LED room 10 ft tall, 14 ft wide and 8 ft deep, with an 8 by 14 ft LED video floor. He led the DSI team through the build, then planned product placement and the content on every screen in the booth: LED posters, mobile tablet displays and interactive whiteboards. He came early and stayed late on all three days of build, expo and breakdown.</p>
+
+<h2>The content: a 3D gym you could walk into</h2>
+<p>For the LED room, Vince built an immersive 3D high school gym and pre-mapped it to that exact rig. The perspective is warped separately for each wall and the floor, and the three views are stitched together so someone standing inside feels like they're flying through the gym. Numbered test patterns lined up every panel before the real content went on.</p>
+<p>Vince estimates custom immersive content like this usually runs thousands of dollars and takes about a month. He built it in 3 days for $15, drawing on his background in immersive media, 3D animation and AI tools. He spent about 2 hours setting up the scene and the camera path, then set up an AI-assisted render farm with a progress bar that worked through the weekend while the team was home with their families.</p>
+
+<h3>LED posters with products that pop off the screen</h3>
+<p>The LED posters ran anamorphic content: 3D renders of the vendors' products floating and spinning in front of the text. Many manufacturers don't give dealers 3D models of their products, so Vince walked down to DSI's warehouse, photographed the real machines and turned the photos into 3D models in minutes.</p>
+
+<h2>At the show</h2>
+<p>Vince stood with DSI's lead sales executive to deliver DSI's introduction at the opening ceremony. He came up with the breakout workshop topics and how to deliver them, then sat in on the workshops to keep the conversation moving, asking questions and answering some of the audience's.</p>
+<p>Immersive experiences take more than great content. They take planning, funding, communication, logistics, setup, facilitation, tear down and everything in between. We shared the full checklist in <a href="/blog/plan-immersive-booth-experience">how to plan an immersive booth experience</a>.</p>
+<p>Want an experience people step into, not just walk past? <a href="/video-photo-production">See our video and immersive production services</a> or book a call below.</p>
+""",
+),
+dict(
     slug="gorman-industries",
     client="Gorman Industries",
     title='Gorman Industries: 75 years, <span class="script">realigned</span>',
