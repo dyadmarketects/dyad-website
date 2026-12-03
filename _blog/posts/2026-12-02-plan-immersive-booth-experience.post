@@ -1,0 +1,113 @@
+<!--
+{
+  "title": "How to Plan an Immersive Trade Show Booth (It Doesn't Start With Content)",
+  "seo_title": "How to Plan an Immersive Trade Show Booth | New Mexico",
+  "description": "A step by step plan for an immersive trade show booth: funding, floor plans, power, partner emails, content mapped to the hardware, staffing and tear down.",
+  "slug": "plan-immersive-booth-experience",
+  "target_query": "how to plan an immersive trade show booth",
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "service": "video-photo-production",
+  "tags": ["Trade shows", "Immersive media", "LED walls", "Event marketing", "New Mexico"],
+  "image": "images/blog/plan-immersive-booth-experience-card.webp",
+  "image_alt": "A visitor standing inside a walk-in LED room whose walls and floor show a 3D high school basketball gym",
+  "summary": [
+    "Treat an immersive booth like a production: the content is one piece of a plan that also covers funding, power, logistics, staffing and tear down.",
+    "Draw a to-scale floor plan with every device and its power draw before you order anything, and get the LED vendor's power spec early.",
+    "Build content for the exact hardware, with the perspective mapped to each wall and the floor, and test it with numbered patterns before the show.",
+    "Give partners a reason to join: product exclusivity, premium displays and chances to speak to the audience."
+  ],
+  "faq": [
+    ["How much power does an LED wall need at a trade show?", "It depends on the size of the wall and the panels, so get the spec sheet from your LED vendor and order power from the show to match. For the walk-in LED room at DSI's NMTIE 2026 booth, the walls and floor called for either 118 amps on single-phase 120V or 40 amps on three-phase 208V, before counting any other device in the booth."],
+    ["How long does custom immersive content take to make?", "Custom 3D content for an LED room often takes weeks. A reusable 3D scene, a planned camera path and automated rendering can bring that down to days. Vince built the 3D gym for DSI's NMTIE booth in 3 days, with about 2 hours of hands-on setup while the rendering ran over a weekend."],
+    ["What makes a booth feel immersive instead of just having big screens?", "Surrounding people. When the walls and floor show one continuous scene, warped so the perspective is right for someone standing inside, visitors stop watching a screen and start feeling like they're somewhere else."],
+    ["Can I make 3D models of my products without the manufacturer's files?", "Often, yes. If the manufacturer doesn't provide 3D models, you can photograph the real product from every angle and turn the photos into a 3D model with photo-to-3D software, then use it in signage and animation."]
+  ]
+}
+-->
+<p>To plan an immersive trade show booth, treat it like a production, not a display. Start with the audience and the space, then lock in funding, draw a to-scale floor plan with the power for every device, line up your partners, build content for the exact hardware you'll use, and plan who staffs it and how it comes down. The content is the part people remember, but it's only one piece.</p>
+
+<p>Vince learned that firsthand. As DSI's Marketing Manager, Vince led DSI's three-booth showcase at NMTIE 2026, New Mexico's largest annual EdTech expo, with a walk-in LED room that turned into a high school gym. Here's the plan he followed, step by step.</p>
+
+<h2>What makes a booth immersive?</h2>
+
+<p>Big screens alone don't do it. A booth feels immersive when it surrounds people. At NMTIE, that meant an LED room 10 ft tall, 14 ft wide and 8 ft deep, with an LED video floor, so the walls and floor could show one continuous scene. The content was warped so the perspective looked right to someone standing inside, which made it feel like flying through a gym instead of watching a video of one.</p>
+
+<figure class="inline-img"><img src="/images/work/dsi-nmtie/gym-wide.webp" alt="A 3D high school gym stitched across the two walls and floor of a walk-in LED room" width="1400" height="1050" loading="lazy" decoding="async"><figcaption>One gym across two walls and a floor at DSI's NMTIE 2026 booth.</figcaption></figure>
+
+<p>Everything else in this post exists to make that moment work.</p>
+
+<h2>1. Decide what the booth has to do</h2>
+
+<p>Before you pick hardware, write down who you're trying to reach and what you want them to do. At an education conference, that might be getting IT directors and teachers to try products hands on. At a home show, it might be booking consultations. The goal decides how big the experience needs to be, which products sit where, and what the content should show.</p>
+
+<h2>2. Fund it with trades and partners</h2>
+
+<p>Immersive booths cost more than a table and a banner, so think beyond your own budget:</p>
+
+<ul>
+  <li><strong>Trade services for fees.</strong> If your business offers something the event needs, ask the organizers about a trade. DSI provided digital signage and content creation, printing and printer rental on site, and reprographics before the event, in exchange for lower registration fees.</li>
+  <li><strong>Invite manufacturers or partners to sponsor.</strong> Vendors whose products you sell often want to be in front of the same audience. Ask them to support demos or sponsor part of the registration.</li>
+  <li><strong>Make it worth their while.</strong> Give each partner a premium display for their product and exclusivity for their product type, so they aren't sharing a table with a competitor. If you can, work with the organizers to give top sponsors a breakout session with attendees.</li>
+</ul>
+
+<p>Then take care of them during the show. Small touches, like drink tickets for every vendor after the expo, go a long way when you want them back next year.</p>
+
+<h2>3. Draw a to-scale floor plan and do the power math</h2>
+
+<p>This is the step that saves you on setup day. Draw the booth to scale, place every device, number it, and list the power each one draws. Don't forget the small stuff: laptops, phones, tablets and extra outlets so partners can charge their gear.</p>
+
+<figure class="inline-img"><img src="/images/work/dsi-nmtie/floor-plan.webp" alt="To-scale floor plan of DSI booths 55 to 57 at NMTIE 2026 with every device numbered and an electrical power key" width="1600" height="1106" loading="lazy" decoding="async"><figcaption>The NMTIE 2026 floor plan, with every device numbered and its power draw in the key.</figcaption></figure>
+
+<p>LED walls and floors are the big ones. Get the power spec from your LED vendor early, because it can call for its own circuits. The walls and floor at NMTIE needed either 118 amps on single-phase 120V or 40 amps on three-phase 208V on their own. Share the plan with the show's electrical contractor and order power before the deadline, when it's usually easier to get what you need.</p>
+
+<p>The same plan doubles as your logistics checklist: what ships, what rides in your own truck, who brings which cable, and where everything goes when it arrives.</p>
+
+<h2>4. Keep every partner in the loop</h2>
+
+<p>When several vendors share a booth, a single clear message beats a dozen scattered emails. Send one branded email with the dates, arrival times, where to ship swag and collateral, lodging details, the floor plan and a short FAQ. A little personalization and motion help it get read. Then follow up with anything that changes.</p>
+
+<h2>5. Build content for the exact hardware</h2>
+
+<p>Immersive content isn't a video you drop on a screen. It has to be made for that specific rig:</p>
+
+<ul>
+  <li><strong>Get the pixel layout.</strong> Know the resolution of each wall and the floor and how the panels are wired.</li>
+  <li><strong>Map the perspective.</strong> Render each surface from the point of view of someone standing inside, so the seams disappear where the walls meet the floor.</li>
+  <li><strong>Test with numbered patterns.</strong> Before the real content goes up, run a test pattern that numbers every panel. It shows you right away if anything is out of order.</li>
+</ul>
+
+<p>Custom 3D content like this can take weeks. With a reusable 3D scene, a planned camera path and automated rendering, it doesn't have to. Vince built the NMTIE gym in 3 days for $15: about 2 hours of hands-on setup, then an AI-assisted render farm with a progress bar that worked through the weekend. You can see the whole build in our <a href="/work/dsi-nmtie-2026">DSI at NMTIE 2026 case study</a>.</p>
+
+<h2>6. Make the products pop, too</h2>
+
+<p>The big experience pulls people in. The signage around it should keep them there. At NMTIE, the LED posters showed 3D renders of the vendors' products spinning in front of the headline, an anamorphic look that seems to come off the screen.</p>
+
+<p>Many manufacturers don't give dealers 3D models of their products. You don't have to wait for them. Photograph the real product from every angle and turn the photos into a 3D model, which can take minutes. If you're designing for LED posters or video boards, our tips on <a href="/blog/led-sign-video-board-content-tips">LED sign and video board content</a> cover readability, contrast and timing.</p>
+
+<h2>7. Plan the people, not just the pixels</h2>
+
+<p>A booth is only as good as the people in it. Decide who greets visitors, who runs each demo and who tracks leads. If you get speaking time, plan the topics and how they'll be delivered, then sit in and help: ask questions to get the room talking and jump in on audience questions when it helps. At NMTIE, Vince also stood with DSI's lead sales executive to deliver the company introduction at the opening ceremony.</p>
+
+<p>If your event is about generating leads, plan the follow-up before the show starts. We shared how a small event budget turned into real profit in <a href="/blog/lead-generation-event-lessons">lead generation event lessons</a>.</p>
+
+<h2>8. Plan the tear down before you set up</h2>
+
+<p>Breakdown is part of the show. Know who stays late, how the hardware gets packed and where it goes, and leave time for it in everyone's schedule. On a three-day build, expo and breakdown, someone has to be first in and last out.</p>
+
+<h2>Your immersive booth checklist</h2>
+
+<ol>
+  <li>Goal and audience written down</li>
+  <li>Funding: trades, sponsors and what each partner gets</li>
+  <li>To-scale floor plan with every device and its power draw</li>
+  <li>Power ordered from the show to match the LED spec</li>
+  <li>Shipping, transport and arrival plan</li>
+  <li>One clear partner email with details and FAQs</li>
+  <li>Content mapped to the hardware and tested with patterns</li>
+  <li>Signage for every screen in the booth</li>
+  <li>Staffing, talks and follow-up plan</li>
+  <li>Tear down plan and thank yous</li>
+</ol>
+
+<p>Want help planning or building an experience people step into? Take a look at our <a href="/video-photo-production">video, photo and immersive content production</a> or <a href="#contact">book a call</a>.</p>
