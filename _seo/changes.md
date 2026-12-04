@@ -5,6 +5,7 @@ Google needs about 4 to 8 weeks to settle after a change, so don't change the sa
 
 | Date | Page | Change | Before (28 days) | Why |
 |---|---|---|---|---|
+| 2026-12-04 | /blog/page/2 (and later pages) | Own title "Branding & Marketing Tips, Page N \| DYAD Blog" (was the /blog/ title plus " (Page N)", 62 characters) and own meta description (was a copy of /blog/'s), set in `build_index()` in `_tools/blog.py` | n/a (page new on 2026-12-04, when the 25th post went live) | seo_check flagged the long title and duplicate description |
 | 2026-12-03 | all pages (schema, footer), /privacy, /terms, /llms.txt | Added legal name "Dyad Marketects, LLC": `legalName` in the Organization schema, footer copyright, Privacy and Terms (operator, contact block, effective date), llms.txt and FACTS.md. Brand name and titles unchanged | n/a (no ranking change expected) | Vince filed the LLC; legal pages and schema should name the legal entity |
 | 2026-11-23 | / and /about | Founder bio names "also known as DYAD Grow, DYAD NM and DYAD Marketing" | dyad marketing 7.4 (30 impressions), dyad 5.3 (18), dyad nm not seen | Vince saw dyadgrow.com missing from the regular results for "dyad nm" |
 | 2026-11-18 | /web-design | Title "Web Design & Development in Albuquerque \| DYAD Marketects" -> "Web Design Company in Albuquerque, NM \| DYAD Marketects" | page avg 76.6, 325 impressions, 3 clicks; "web design albuquerque" ~90 | match "web design company albuquerque" searches |

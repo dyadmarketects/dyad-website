@@ -404,8 +404,11 @@ def build_index(posts):
                 (f'<span aria-current="page">{k}</span>' if k == i else f'<a href="{href(k)}">{k}</a>') for k in range(1, n + 1)) + (
                 f'<a href="{href(i+1)}" rel="next">Older &rarr;</a>' if i < n else "") + "</nav>"
         crumbs = [("Home", SITE + "/"), ("Blog", SITE + "/blog/")] + ([(f"Page {i}", url)] if i > 1 else [])
-        title = "Branding & Marketing Tips for Albuquerque | DYAD Blog" + (f" (Page {i})" if i > 1 else "")
-        out = listing(items, url, title, "Branding, web design, video and social media advice for Albuquerque and New Mexico businesses from DYAD Marketects (DYAD Grow).",
+        # pages 2+ get their own title and description (no duplicates, title stays under 60 characters)
+        title = "Branding & Marketing Tips for Albuquerque | DYAD Blog" if i == 1 else f"Branding & Marketing Tips, Page {i} | DYAD Blog"
+        desc = ("Branding, web design, video and social media advice for Albuquerque and New Mexico businesses from DYAD Marketects (DYAD Grow)." if i == 1 else
+                f"Page {i} of the DYAD Marketects blog: earlier branding, web design, video and social media tips for Albuquerque and New Mexico businesses.")
+        out = listing(items, url, title, desc,
                       'The DYAD <span class="script">Blog</span>', crumbs,
                       "Straight answers on branding, websites, video and social media for Albuquerque and New Mexico businesses, from the DYAD Marketects studio.",
                       "all", pager, [blog_ld] if i == 1 else None)
