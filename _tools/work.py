@@ -326,7 +326,7 @@ dict(
     description="How DYAD Marketects replaced an AI-only first draft with a custom, immersive website for Albuquerque's Jerky Fixx, with every 3D model built by DYAD.",
     service="web-design",
     date="2026-10-29",
-    updated="2026-10-29",
+    updated="2026-12-10",
     image="images/jerky-fixx-card.webp",
     image_alt="The Jerky Fixx homepage hero with a lime Cure the Craving headline, yellow warning tape and floating 3D jerky on a magenta background",
     tags=["Website", "3D Models", "Scroll Motion", "Local SEO"],
@@ -356,8 +356,8 @@ dict(
 <p>The new website launched on <a href="https://jerkyfixx.com/" target="_blank" rel="noopener">jerkyfixx.com</a> in late October 2026. Their daughter, Aaliyah Penn, who is studying web design, manages and maintains it, so it was built for her to run.</p>
 
 <h2>Where it started: an AI-only first draft</h2>
-<p>The family's first draft of a website had been made with AI only. Here's a scroll through it. It's tidy and readable, with a retro sunset graphic, a neon grid and a card grid of flavors. It also looks like it could belong to any snack brand. There are no photos of the family, the booth or the jerky, and nothing in it says why Jerky Fixx is different.</p>
-<figure class="cs-film" style="margin:28px 0"><video muted loop playsinline preload="none" poster="/images/work/jerky-fixx/first-draft-poster.webp" width="1280" height="720" data-autoplay aria-label="Scroll-through of the AI-only first draft of the Jerky Fixx website"><source src="/videos/jerky-fixx-first-draft.mp4" type="video/mp4"></video></figure>
+<p>The family's first draft of a website had been made with AI only. Here's a scroll through it on a computer and on a phone. It's tidy and readable, with a retro sunset graphic, a neon grid and a card grid of flavors. It also looks like it could belong to any snack brand. There are no photos of the family, the booth or the jerky, and nothing in it says why Jerky Fixx is different.</p>
+<div class="cs-show" style="margin:28px 0"><figure class="cs-browser"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><video muted loop playsinline preload="none" poster="/images/work/jerky-fixx/first-draft-desktop-poster.webp" width="1270" height="690" data-autoplay aria-label="Desktop scroll-through of the AI-only first draft of the Jerky Fixx website"><source src="/videos/jerky-fixx-first-draft-desktop.mp4" type="video/mp4"></video></figure><figure class="cs-phone"><video muted loop playsinline preload="none" poster="/images/work/jerky-fixx/first-draft-phone-poster.webp" width="540" height="984" data-autoplay aria-label="Phone scroll-through of the AI-only first draft of the Jerky Fixx website"><source src="/videos/jerky-fixx-first-draft-phone.mp4" type="video/mp4"></video></figure></div>
 <p>We replaced it with a custom design directed by a human, built around the brand's own ideas and the family's own assets. If you're weighing the two approaches yourself, we wrote up <a href="/blog/ai-generated-website-vs-custom-design">why AI-only websites all look the same</a>.</p>
 
 <h2>What we built</h2>
