@@ -1,0 +1,103 @@
+<!--
+{
+  "title": "What Is Projection Mapping? What I Learned Making a Flat Wall Look 3D at LDI 2026",
+  "seo_title": "What Is Projection Mapping? Lessons From LDI 2026",
+  "description": "Projection mapping fits video to real surfaces so a flat wall can look 3D. What Vince learned in a hands-on MadMapper class at LDI 2026, and how brands use it.",
+  "slug": "projection-mapping-ldi-2026",
+  "target_query": "what is projection mapping",
+  "date": "2026-12-10",
+  "updated": "2026-12-10",
+  "service": "video-photo-production",
+  "tags": ["Projection mapping", "Immersive media", "MadMapper", "LDI 2026", "Las Vegas"],
+  "image": "images/blog/projection-mapping-ldi-2026-card.webp",
+  "image_alt": "Three steps of a projection mapping build: a cube outlined in blue tape on a wall, the cube scene lined up in MadMapper, and the finished cube with a brick room and a brain projected on the wall",
+  "summary": [
+    "Projection mapping uses a projector and mapping software to fit images and video to real surfaces, like walls, corners, objects or whole buildings, instead of a flat rectangle.",
+    "With the right content and perspective, a flat wall can look like it has real 3D depth.",
+    "Vince took a full-day, hands-on MadMapper course at LDI 2026 in Las Vegas and built a 3D illusion on a flat wall with Photoshop, Canva and MadMapper chroma key.",
+    "Businesses can use projection mapping for storefronts, galas, trade show booths, product launches and lobbies, often as a lighter alternative to a permanent LED wall."
+  ],
+  "faq": [
+    ["What is projection mapping?", "Projection mapping is a way of projecting video or images onto real surfaces so the content fits their shape. Mapping software warps and masks the picture to line up with the edges of a wall, a corner, an object or a building, so it looks like the surface itself is changing instead of showing a flat rectangle of video."],
+    ["What software is used for projection mapping?", "MadMapper is one popular tool, and it's the one taught in the LDI 2026 course Vince took. Others include Resolume and TouchDesigner. Most designers also use tools like Photoshop, Canva or After Effects to make the content before it goes into the mapping software."],
+    ["How do you make a flat wall look 3D with a projector?", "You build content in forced perspective. Draw the shape you want on the wall, design artwork whose lines and shadows match that shape from where the audience stands, then use mapping software to warp and mask it to the exact outline. The eye reads the shading and the angles as depth, even though the wall is flat."],
+    ["Is projection mapping better than an LED wall?", "It depends on the job. Projection is great for odd shapes, big temporary surfaces and events, and the gear can be packed up afterward, but it needs a darker room or a bright projector. LED walls are brighter, work in daylight and suit permanent installs, but they're fixed rectangles that cost more up front."]
+  ]
+}
+-->
+<p>Projection mapping is the art of fitting light to real things. You aim a projector at a surface, like a wall, a corner, a sculpture or a whole building, and mapping software warps and masks the video so it lines up with that surface's edges. Instead of a flat rectangle of video, the surface itself seems to change. Done well, a flat wall can look like it has real 3D depth.</p>
+
+<p>Vince King, the founder of DYAD Marketects, just spent a full day learning that craft hands-on at LDI 2026 in Las Vegas. Here's what projection mapping is, how the 3D illusion works, what he built in class and why it matters for brands in New Mexico.</p>
+
+<figure class="inline-img tall"><video style="display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:14px;background:#0a0a0a" controls playsinline preload="none" poster="/images/blog/projection-mapping-ldi-2026-video-poster.webp" width="720" height="900" aria-label="LDI 2026 recap narrated by Vince King: a hands-on MadMapper projection mapping class and a flat wall made to look 3D"><source src="/videos/blog/projection-mapping-ldi-2026.mp4" type="video/mp4"></video><figcaption>A minute at LDI 2026, narrated by Vince: the show, the MadMapper class and the flat wall that looks 3D.</figcaption></figure>
+
+<h2>Why DYAD went to LDI 2026</h2>
+
+<p>Brand storytelling doesn't stop at a logo or a website anymore. It shows up on LED walls, video boards, event stages, storefronts and the physical spaces where people actually meet a brand. To serve our clients and partners well, we want to be able to tell their story on every one of those surfaces, not just the ones we already know.</p>
+
+<p>That's not new territory for Vince. He started animating for planetarium domes at 12 with the UNM LodeStar team, and immersive media has been part of his work ever since. But the tools keep moving, and the best way to stay useful to the people we serve is to keep learning from the people pushing those tools forward. So when the chance came to train at LDI, he took it.</p>
+
+<h2>What is LDI?</h2>
+
+<p><a href="https://livedesignonline.com/news/ldi-announces-2027-dates-moves-new-orleans-october" target="_blank" rel="noopener">LDI (Live Design International)</a> describes itself as the leading event for the live design, entertainment technology and experiential production community. It's been running since 1988. LDI 2026 took place December 2 to 8 at the Las Vegas Convention Center, with a show floor full of lighting, video, projection and audio, plus a training program called LDInstitute for hands-on courses. Next year the show moves to New Orleans in October.</p>
+
+<h2>The class: MadMapper Fundamentals &amp; Advanced Techniques</h2>
+
+<p>Vince's course was <a href="https://www.ldishow.com/event/live-design-international-2026/session/madmapper-0" target="_blank" rel="noopener">MadMapper Fundamentals &amp; Advanced Techniques</a>, a full-day LDInstitute course in the Software Training track, taught by Manuel "Manet" Padilla. Everyone brought their own laptop. The morning covered projection mapping, LED mapping and real-time visuals. The afternoon went deeper into advanced masking, pixel mapping, generative content, interactive features and optimization.</p>
+
+<figure class="inline-img tall"><img src="/images/blog/projection-mapping-ldi-2026-manet-class.webp" alt="Manet Padilla teaching at an LDI-branded desk at the front of a classroom, with MadMapper open on a student laptop in the foreground" width="900" height="1125" loading="lazy" decoding="async"><figcaption>Manet teaching the MadMapper course, with MadMapper open on a laptop in the front row.</figcaption></figure>
+
+<p>The best part was that it was all hands-on. We took our own digital artwork and motion graphics off the screen and into physical space, using lighting, masking and optical illusions to make them belong to the surfaces in the room.</p>
+
+<h2>How projection mapping works</h2>
+
+<p>Every projection mapping piece, from a tabletop demo to a building facade, comes down to the same handful of parts:</p>
+
+<ol>
+  <li><strong>A surface.</strong> A wall, a corner, a prop, a product, a building. Its shape decides everything else.</li>
+  <li><strong>A projector.</strong> Placed so it can cover the surface, ideally without people walking through the beam.</li>
+  <li><strong>Mapping software.</strong> Tools like MadMapper let you draw shapes that match the surface, then warp, mask and assign content to each one so it lines up with the real edges.</li>
+  <li><strong>Content made for that surface.</strong> This is where the magic happens. Generic video just looks bent. Content designed for the shape looks like part of it.</li>
+  <li><strong>Light control.</strong> Projection looks best in a darker space, so the room's lighting is part of the design.</li>
+</ol>
+
+<p>One of the class demos showed how far that can go. A projector aimed into the corner where two walls meet turned them into one scene, with a checkered floor stretching back and a giant brain floating above it.</p>
+
+<figure class="inline-img tall"><img src="/images/blog/projection-mapping-ldi-2026-corner-brain.webp" alt="A large brain floating above a checkered floor, projected into the inside corner where two classroom walls meet" width="720" height="900" loading="lazy" decoding="async"><figcaption>Two flat walls, one 3D scene: a corner mapping demo from the class.</figcaption></figure>
+
+<h2>How I made a flat wall look 3D</h2>
+
+<p>For his own piece, Vince set out to make a single flat wall look like it had a little room built into it. Here's how it came together:</p>
+
+<ol>
+  <li><strong>Tape out the shape.</strong> He outlined a cube on the wall in blue painter's tape: three faces meeting at one inside corner. The tape gives you a physical guide to map to.</li>
+  <li><strong>Build the scene.</strong> In Photoshop and Canva, he designed a tiny room to fit that shape: brick walls, a window, a framed picture, a checkered floor with a shadow and a brain floating in the middle. The angles of the walls and floor match the cube's perspective.</li>
+  <li><strong>Key and map it in MadMapper.</strong> Using MadMapper's chroma key, he dropped out the background so only the room was projected, then warped and masked the scene to the taped edges.</li>
+  <li><strong>Turn the lights down and step back.</strong> From the audience's side, the shading and perspective read as depth. The wall is flat, but your eye says there's a room inside it.</li>
+</ol>
+
+<p>The feedback in the room said it all: when you keep it simple, it really works. That's a lesson that goes well beyond projectors. The strongest illusions, and the strongest brands, usually come from a clear idea executed carefully.</p>
+
+<h2>Where businesses can use projection mapping</h2>
+
+<p>You don't need a Las Vegas budget to put this to work. A projector and well-made content can turn ordinary surfaces into something people stop and look at:</p>
+
+<ul>
+  <li><strong>Galas and fundraisers.</strong> Logos, sponsor walls and themed scenes that transform a ballroom for one night.</li>
+  <li><strong>Trade show booths.</strong> Product reveals and illusions that pull people in from the aisle. Our guide to <a href="/blog/plan-immersive-booth-experience">planning an immersive trade show booth</a> covers the rest of the plan.</li>
+  <li><strong>Storefronts and windows.</strong> After-hours displays that turn a window into a moving sign.</li>
+  <li><strong>Product launches.</strong> Mapping light onto the product itself so the story happens on the real thing.</li>
+  <li><strong>Lobbies and offices.</strong> A feature wall that changes with the season, the campaign or the visitor.</li>
+</ul>
+
+<p>Projection and LED walls work well together, too. LED shines in bright, permanent spaces, while projection is great for odd shapes and events. If you're already working with screens, our tips on <a href="/blog/led-sign-video-board-content-tips">designing content for LED signs and video boards</a> apply to both.</p>
+
+<h2>What's next: immersive experiences in New Mexico</h2>
+
+<p>This trip happened thanks to DSI (Document Solutions, Inc.), where Vince leads marketing. DSI is investing in bringing immersive, interactive video wall experiences to New Mexico, building on work like the <a href="/work/dsi-nmtie-2026">walk-in LED room at NMTIE 2026</a>. And there's something big in the works that we can't talk about just yet. Stay tuned.</p>
+
+<figure class="inline-img tall"><img src="/images/blog/projection-mapping-ldi-2026-with-manet.webp" alt="Manet Padilla and Vince King posing in front of a Welcome to Las Vegas digital sign at the Las Vegas Convention Center" width="900" height="1125" loading="lazy" decoding="async"><figcaption>Manet Padilla and Vince King at LDI 2026.</figcaption></figure>
+
+<p>A big thank you to DSI for the opportunity, to LDI for building a place where this industry can learn together, and to Manet for a class that was generous, practical and a lot of fun.</p>
+
+<p>If you have a wall, a window, a stage or an event that needs to tell a story, <a href="/video-photo-production">see how our video and immersive production works</a> or book a call below. We'd love to help you make people stop and look.</p>
