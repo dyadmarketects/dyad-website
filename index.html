@@ -2645,16 +2645,19 @@
 <script>
 /*shared-js:go*/
 (function(){
-  /* Floating "Start my project" button: slides in once you scroll past the hero, steps aside while the contact form or a menu is on screen */
+  /* Floating "Start my project" button: slides in once you scroll past the hero, steps aside while the contact form, the footer or a menu is on screen */
   var go = document.getElementById('goCta');
   if(go){
     var hero = document.querySelector('#hero, .bhero, section.hero, .post-hero, .cs-hero');
     var form = document.getElementById('contact'), formOn = false;
     if(form && 'IntersectionObserver' in window) new IntersectionObserver(function(es){ formOn = es[0].isIntersecting; tick(); }, {threshold:.12}).observe(form);
+    /* ...and slides out again once the footer comes into view, so it never covers the footer links */
+    var foot = document.querySelector('footer'), footOn = false;
+    if(foot && 'IntersectionObserver' in window) new IntersectionObserver(function(es){ footOn = es[0].isIntersecting; tick(); }, {threshold:0}).observe(foot);
     function tick(){
       var past = hero ? hero.getBoundingClientRect().bottom < 80 : window.scrollY > 600;
       var menu = document.querySelector('.mobile-menu.open, .mm.open');
-      go.classList.toggle('show', past && !formOn && !menu);
+      go.classList.toggle('show', past && !formOn && !footOn && !menu);
     }
     var tq = 0; function queue(){ if(!tq) tq = requestAnimationFrame(function(){ tq = 0; tick(); }); }
     window.addEventListener('scroll', queue, {passive:true}); window.addEventListener('resize', queue); tick();
