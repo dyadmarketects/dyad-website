@@ -1,0 +1,139 @@
+<!--
+{
+  "title": "Email Marketing Basics for Local Businesses",
+  "seo_title": "Email Marketing Basics for Local Businesses in New Mexico",
+  "description": "Email marketing basics for local businesses: how to build a list with permission, what to send, how often to send it, and the rules every email has to follow.",
+  "slug": "email-marketing-basics-local-business",
+  "target_query": "how to start email marketing for a small business",
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "service": "social-media-marketing",
+  "tags": ["Email marketing", "Content marketing", "Newsletters", "Small business", "New Mexico"],
+  "image": "images/blog/email-marketing-basics-local-business-card.webp",
+  "image_alt": "Lavender graphic reading Email marketing basics, beside a pink envelope with a newsletter that says Hello, neighbor sliding out of it",
+  "summary": [
+    "Start with permission. Email people who asked to hear from you, and never buy a list.",
+    "Send one useful email a month to begin with. Move to every two weeks or weekly only when you have enough worth saying.",
+    "Give each email one main point and one clear next step, like book, visit, order or reply.",
+    "Every marketing email needs an honest subject line, a valid postal address and an easy way to opt out."
+  ],
+  "faq": [
+    ["How often should a small business send marketing emails?", "Once a month is a good place to start. If people keep clicking and replying and you have enough to say, try every two weeks or weekly. Let clicks, replies and unsubscribes tell you whether to speed up or slow down."],
+    ["Can I email customers who never signed up for my list?", "Ask first. United States law focuses on honest content and a working opt-out, but inbox providers like Google tell senders to make sure recipients opted in. People who didn't ask for your emails are also far more likely to mark them as spam."],
+    ["Should I buy an email list to get started?", "No. Google tells senders not to purchase email addresses, and Mailchimp prohibits purchased and rented lists. The people on them never asked to hear from you, so a small list of real customers will serve you better."],
+    ["Do I need a website to start email marketing?", "No, but it helps. You can collect signups at your counter or at events with an email platform's hosted form. A website gives your emails somewhere to send people and gives new visitors a place to join."]
+  ]
+}
+-->
+<p>To start email marketing for a small business, you need four things: a list of people who said yes to hearing from you, an email platform to send from, one useful email a month, and a clear next step in each one. That's the whole foundation. Everything else, like automations and segments, can wait until that part is running.</p>
+
+<p>Email is worth the effort because the list is yours. A social platform decides who sees your posts. With email, you're reaching someone who gave you their address on purpose, and you can take that list with you if you ever switch tools. For a local business, that's a direct line to the people most likely to come back.</p>
+
+<h2>How do you build an email list the right way?</h2>
+
+<p>Ask. The best list is made of people who already know you: customers, past clients, regulars, event visitors and neighbors who follow what you do. Here are places to ask:</p>
+
+<ul>
+  <li><strong>At the counter:</strong> a small sign with a QR code that opens your signup form.</li>
+  <li><strong>On your website:</strong> a short form in the footer and on your contact page. Name and email is plenty.</li>
+  <li><strong>On order, booking and intake forms:</strong> a checkbox people tick themselves. Google advises against boxes that are already checked.</li>
+  <li><strong>At markets and events:</strong> a tablet or a clipboard at your booth.</li>
+  <li><strong>On social media:</strong> a signup link in your bio and an occasional post saying what subscribers get.</li>
+</ul>
+
+<p>Tell people what they're signing up for. "Join our newsletter" is vague. "Get our seasonal menu and event dates once a month" gives them a reason, and it sets an expectation you can keep.</p>
+
+<h3>Why you should never buy a list</h3>
+
+<p>Purchased lists look like a shortcut, but they cause trouble. <a href="https://support.google.com/mail/answer/81126?hl=en-EN" target="_blank" rel="noopener">Google's email sender guidelines</a> tell senders not to purchase addresses and to make sure recipients opted in. <a href="https://mailchimp.com/help/requirements-and-best-practices-for-lists/" target="_blank" rel="noopener">Mailchimp prohibits</a> purchased, rented and scraped lists outright. Those contacts don't know you, so they ignore you or hit the spam button, and that makes it harder to reach the customers who do want your emails.</p>
+
+<h2>What do you need to set up first?</h2>
+
+<ol>
+  <li><strong>An email platform.</strong> Don't send to a big group from your personal inbox. A proper platform handles signups, unsubscribes and reporting for you. Pick one that's easy to use and lets you export your list.</li>
+  <li><strong>An address on your own domain.</strong> Something like hello@yourbusiness.com looks more trustworthy than a free email address and gives you a sender identity you control.</li>
+  <li><strong>Authentication.</strong> Google asks everyone who sends to Gmail accounts to set up SPF or DKIM, and bulk senders need both plus DMARC. These are records on your domain that help prove an email really came from you. Your platform will have instructions, or your web person can add them.</li>
+  <li><strong>A simple template.</strong> Your logo, your colors, one readable font and a footer. Use the same one every time so people recognize you at a glance.</li>
+  <li><strong>A welcome email.</strong> Set one to send automatically when someone joins. Say thanks, tell them what to expect and point them to one useful thing.</li>
+</ol>
+
+<h2>What should a local business send?</h2>
+
+<p>Send things your customers would miss if they didn't get them. If you're stuck, rotate through these:</p>
+
+<ul>
+  <li><strong>What's new:</strong> a new product, service, menu item or team member.</li>
+  <li><strong>What's coming up:</strong> events, seasonal hours, holiday deadlines and booking windows.</li>
+  <li><strong>A helpful tip:</strong> answer one question customers ask you all the time. An HVAC company could explain when to schedule a swamp cooler startup.</li>
+  <li><strong>A look behind the scenes:</strong> how something gets made, or who makes it. Use real photos.</li>
+  <li><strong>A subscriber heads up:</strong> first word on limited items or open appointments.</li>
+</ul>
+
+<p>You don't have to write it all from scratch, either. A social post that got good comments can become an email, and a good email can become three posts. Our <a href="/blog/new-mexico-marketing-calendar">New Mexico marketing calendar</a> can help you plan around local moments like Balloon Fiesta and the holidays.</p>
+
+<h3>What a monthly newsletter teaches you</h3>
+
+<figure class="inline-img"><img src="/images/blog/email-marketing-basics-local-business-kunm-zounds.webp" alt="Fanned pages of Zounds, the KUNM radio newsletter, with a November 2012 cover, an auction page, a program schedule and radio highlights" width="1440" height="740" loading="lazy" decoding="async"><figcaption>Pages from Zounds, KUNM's monthly web and print newsletter, November 2012.</figcaption></figure>
+
+<p>Our founder, Vince, learned this rhythm early. Before DYAD, he was the graphic designer for KUNM, Albuquerque's public radio station, where he laid out Zounds, its monthly web and print newsletter. The pages above show a pattern any local business can borrow: a cover with one big story, an upcoming event, a schedule people will want to keep, and a few highlights. The format stays familiar while the content changes every month. That's what makes a newsletter manageable to produce and easy to read.</p>
+
+<h2>How often should you send marketing emails?</h2>
+
+<p>Start with once a month. It's enough to stay in touch, and it's a pace most owners can keep up.</p>
+
+<p>There's room to grow from there. In a <a href="https://www.mailjet.com/blog/email-best-practices/how-many-marketing-emails-is-too-many/" target="_blank" rel="noopener">2024 Sinch survey shared by Mailjet</a>, 40% of people said they'd like newsletters with updates or tips weekly, while 24% wanted them no more than once a month. So a weekly email can work, but only if you have something worth opening each week.</p>
+
+<p>Your type of business matters too. A restaurant with changing specials may have weekly news. A contractor might send monthly, then add a reminder before the busy season. Whatever you choose, keep it steady. It's the same lesson we shared in our post on <a href="/blog/how-often-post-social-media-small-business">how often to post on social media</a>: a rhythm you can hold beats a burst followed by silence.</p>
+
+<h2>How do you write an email people open and act on?</h2>
+
+<ul>
+  <li><strong>Use a name they know.</strong> Send from your business name, or a person at your business.</li>
+  <li><strong>Make the subject line specific.</strong> "Holiday hours and last day to order" beats "December newsletter."</li>
+  <li><strong>Lead with the point.</strong> Put the most useful thing in the first two sentences.</li>
+  <li><strong>Stick to one main action.</strong> Book, order, visit, RSVP or reply. Five buttons compete with each other.</li>
+  <li><strong>Design for a phone.</strong> Use one column, large text and buttons that are easy to tap.</li>
+  <li><strong>Keep key details as text.</strong> If your whole email is one flyer image, anyone with images turned off sees nothing. Type out dates, addresses and hours, and add alt text to photos.</li>
+</ul>
+
+<p>Before you send, email yourself a test. Open it on your phone, tap every link and read it out loud once.</p>
+
+<h2>What are the rules for marketing emails?</h2>
+
+<p>In the United States, commercial email falls under the CAN-SPAM Act. It has no exception for small businesses emailing other businesses. The <a href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" target="_blank" rel="noopener">FTC's compliance guide</a> is short and worth reading in full. The basics:</p>
+
+<ul>
+  <li>Use accurate "From" and "Reply-To" information.</li>
+  <li>Write subject lines that match what's inside.</li>
+  <li>Make it clear the message is an ad.</li>
+  <li>Include a valid postal address. A street address, a registered P.O. box or a registered private mailbox all count.</li>
+  <li>Explain how to opt out, and make it easy.</li>
+  <li>Honor opt-outs within 10 business days.</li>
+  <li>Keep an eye on anyone sending for you. You're still responsible if you hire it out.</li>
+</ul>
+
+<p>Penalties apply to each email that breaks the rules, so get your footer right once and reuse it. This is general information, not legal advice. If you email people in other countries, or you work in a regulated field like health care, check with an attorney about what else applies.</p>
+
+<h2>How do you know if it's working?</h2>
+
+<p>Don't lean too hard on open rates. Mailchimp explains that <a href="https://mailchimp.com/help/about-apple-mpp/" target="_blank" rel="noopener">Apple's Mail Privacy Protection inflates opens</a>, because an email can register as opened before anyone reads it. Watch these instead:</p>
+
+<ul>
+  <li><strong>Clicks:</strong> did people go where you pointed them?</li>
+  <li><strong>Replies, bookings and orders:</strong> ask new and returning customers what brought them in.</li>
+  <li><strong>Unsubscribes:</strong> a few are normal. A jump after one email is a message worth hearing.</li>
+  <li><strong>Spam complaints:</strong> Google recommends staying below 0.1% and never reaching 0.3%.</li>
+</ul>
+
+<p>Clean your list once or twice a year, too. Remove addresses that bounce, and ask people who've gone quiet if they still want to hear from you. A smaller list that wants your emails is healthier than a big one that doesn't.</p>
+
+<h2>A simple 30 day plan to get started</h2>
+
+<ol>
+  <li><strong>Week 1:</strong> choose a platform, set up your domain address and authentication, and build your template.</li>
+  <li><strong>Week 2:</strong> add a signup form to your website, put a QR code at your counter and write your welcome email.</li>
+  <li><strong>Week 3:</strong> invite customers to join in person, on social media and on your receipts or invoices.</li>
+  <li><strong>Week 4:</strong> send your first email. Keep it short, with one story and one next step. Then put next month's send date on your calendar.</li>
+</ol>
+
+<p>If you'd rather hand it off, email marketing is part of our <a href="/social-media-marketing">social media and content marketing services</a>, so your newsletter, posts and website all sound like the same business. <a href="#contact">Book a call</a> and we'll talk through what would make sense for yours.</p>
