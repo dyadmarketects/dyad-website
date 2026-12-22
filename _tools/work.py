@@ -65,7 +65,7 @@ dict(
     ],
     body="""
 <h2>The project</h2>
-<p>NMTIE (New Mexico Technology in Education) brings K-12 and higher education technology leaders from across the state to Isleta Resort &amp; Casino in Albuquerque. DSI (Document Solutions, Inc.) took three booths at the exhibit entry for NMTIE 2026, November 11 to 13.</p>
+<p>NMTIE (New Mexico Technology in Education) brings K-12 and higher education technology leaders from across the state to Isleta Resort &amp; Casino in Albuquerque. <a href="https://www.dsinm.com" target="_blank" rel="noopener">DSI</a> (Document Solutions, Inc.) took three booths at the exhibit entry for NMTIE 2026, November 11 to 13.</p>
 <p>As DSI's Marketing Manager, Vince led the whole thing: registration, funding, vendors, logistics, content, the booth build, the show itself and the breakdown. The goal was a booth built to be unlike anything else on the expo floor.</p>
 [[reel]]
 <h2>Immersion doesn't start with content</h2>
@@ -144,7 +144,7 @@ dict(
     ],
     body="""
 <h2>The client</h2>
-<p>Gorman Industries is an HVAC supplier in Albuquerque, New Mexico. Since 1950 it has built a trusted reputation through knowledgeable service, strong relationships and dependable support for the state's HVAC professionals.</p>
+<p><a href="https://www.gormanindustries.com" target="_blank" rel="noopener">Gorman Industries</a> is an HVAC supplier in Albuquerque, New Mexico. Since 1950 it has built a trusted reputation through knowledgeable service, strong relationships and dependable support for the state's HVAC professionals.</p>
 <p>That trust was the asset to protect. Customers already knew Gorman. The brand just didn't look as professional and consistent as the company actually is.</p>
 
 <h2>Where Gorman started</h2>
