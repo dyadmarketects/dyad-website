@@ -206,7 +206,7 @@ dict(
     ],
     body="""
 <h2>The client</h2>
-<p>Chesterton Academy of Albuquerque is a school in Albuquerque, New Mexico. Like a lot of schools and nonprofits, it has a great story to tell and no in-house marketing team to tell it.</p>
+<p><a href="https://www.chestertonabq.com/" target="_blank" rel="noopener">Chesterton Academy of Albuquerque</a> is a school in Albuquerque, New Mexico. Like a lot of schools and nonprofits, it has a great story to tell and no in-house marketing team to tell it.</p>
 
 <h2>The ask</h2>
 <p>One film that could do a lot of jobs. It needed to work at a fundraising event, on social media, on the website and in onboarding for new families, without making a separate video for each.</p>
@@ -301,7 +301,7 @@ dict(
     ],
     body="""
 <h2>The client</h2>
-<p>Houser Raspberry Ranch is a beloved landmark in the Mora Valley of northern New Mexico. It's a family legacy, and it needed a brand that could carry that history into everything from a business card to an Instagram post.</p>
+<p><a href="https://www.houser-rr.com" target="_blank" rel="noopener">Houser Raspberry Ranch</a> is a beloved landmark in the Mora Valley of northern New Mexico. It's a family legacy, and it needed a brand that could carry that history into everything from a business card to an Instagram post.</p>
 <p>Vincent King, DYAD's founder, has been Houser's Marketing Specialist since 2024, leading PR, social media, email, web, branding and event planning.</p>
 
 <h2>A full identity and print system</h2>
@@ -421,7 +421,7 @@ dict(
     ],
     body="""
 <h2>The ask</h2>
-<p>Rio Rancho Events Center reached out with a quick question: did DYAD take on freelance graphic design, and was there time free the following week? A lineup of upcoming shows needed graphics for the arena's two biggest screens, the in-bowl video board and the stadium ribbon board.</p>
+<p><a href="https://www.rioranchoeventscenter.com/" target="_blank" rel="noopener">Rio Rancho Events Center</a> reached out with a quick question: did DYAD take on freelance graphic design, and was there time free the following week? A lineup of upcoming shows needed graphics for the arena's two biggest screens, the in-bowl video board and the stadium ribbon board.</p>
 <p>Their marketing coordinator, Crystal Hostler, had a lot on her plate. So DYAD stepped in to work right alongside her and keep the whole run on schedule, with every graphic due within a week of kickoff.</p>
 
 <h2>What we made</h2>

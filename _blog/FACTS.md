@@ -50,7 +50,15 @@ Link a business's own website on its first plain-text mention on each page (not 
 - Global Give-A-Book: https://www.globalgiveabook.org/
 - KUNM: https://www.kunm.org/
 - WSI Web Enhancers (owner Jukka Jumisko): https://www.wsiwebenhancers.com/
-- Not yet confirmed (no link until Vince adds the URL): Houser Raspberry Ranch, The Rusty Nail Saloon, Chesterton Academy of Albuquerque, Valley of the Mills Association, Rio Rancho Events Center, Ryan Cello Music, Viva New Mexico Foods, Numinous Counseling, Market Max Ventures, Century Sign Builders.
+- Houser Raspberry Ranch and The Rusty Nail Saloon (the ranch's saloon, same site): https://www.houser-rr.com
+- Chesterton Academy of Albuquerque: https://www.chestertonabq.com/
+- Rio Rancho Events Center: https://www.rioranchoeventscenter.com/
+- Ryan Cello Music (Ryan Smith Cello Music): https://www.ryansmithcellomusic.com/
+- Numinous Counseling: https://numinouscounseling.com/
+- Market Max Ventures: https://www.marketmaxventures.com/
+- Century Sign Builders: https://www.csbsigns.com/
+- Viva New Mexico Foods (Facebook page): https://www.facebook.com/share/1DnCohnpmP/
+- No website (leave unlinked): Valley of the Mills Association.
 
 ## Testimonials
 - Quote only from the testimonials section of `index.html`, word for word, with the exact client name and location shown there.

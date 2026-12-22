@@ -122,7 +122,7 @@ dict(id="cnm", year="'17", title="Architecture meets marketing",
 
 dict(id="century-sign-builders", year="'19", title="Design grounded by gravity",
   summary="As an Environmental Graphic Designer and Production Artist at Century Sign Builders, I took signage from concept to design to production to installation, building ADA compliant wayfinding from site surveys and architectural plans.",
-  story="""<p>In 2019 I worked as an Environmental Graphic Designer and Production Artist at Century Sign Builders, a local sign design and manufacturing company.</p>
+  story="""<p>In 2019 I worked as an Environmental Graphic Designer and Production Artist at <a href="https://www.csbsigns.com/" target="_blank" rel="noopener">Century Sign Builders</a>, a local sign design and manufacturing company.</p>
 <p>Every team had three roles. A project manager assessed the customer&rsquo;s needs, ran site surveys and met with contractors and architects. An environmental graphic designer created visually dynamic, ADA compliant, branded wayfinding based on the customer&rsquo;s needs and the environment, along with full production specs and installation guides. A production artist took approved designs and formatted them for production.</p>
 <p>The unique thing about my team was that it was just me and a project manager, so I had to learn everything quickly, from concept to design to production to installation. When my project manager was out on an extended leave, I worked directly with clients like Utah Navajo Health System, Inc. to take the entire project from start to finish.</p>
 <p>I used architectural plans and site visit assessments to create to scale renderings, not only for the client to see, but for our production team to fabricate the signage in house and our installation team to mount it. Every specification had to be spelled out, from quantities, messages and locations to substrates, sizes, hardware and mounting technique. That&rsquo;s how the client and every department stayed on the same page.</p>
@@ -172,7 +172,7 @@ dict(id="classroom-to-career", year="'23", title="Classroom to career",
 
 dict(id="houser-raspberry-ranch", year="'24", title="Growing a ranch brand",
   summary="I partnered with Houser Raspberry Ranch as their Marketing Specialist, leading PR, social media, email, web, branding and event planning, plus the full logo design and brand strategy for their Rusty Nail Saloon.",
-  story="""<p>In 2024 I also partnered with Houser Raspberry Ranch in the Mora Valley as their Marketing Specialist. I lead their PR initiatives, social media content and management, email campaigns and website management.</p>
+  story="""<p>In 2024 I also partnered with <a href="https://www.houser-rr.com" target="_blank" rel="noopener">Houser Raspberry Ranch</a> in the Mora Valley as their Marketing Specialist. I lead their PR initiatives, social media content and management, email campaigns and website management.</p>
 <p>The branding work covers business cards, menus, documentation, email signatures, flyers, a recruiting initiative, event planning, app development and more, plus comprehensive logo design and brand strategy for their Rusty Nail Saloon. Two years of consistent, on brand social content took the ranch&rsquo;s Facebook page from 0 to 2.7K followers.</p>""",
   media=[("@/images/houser-cards.jpg", "Houser Raspberry Ranch business cards"),
          ("@/images/houser-instagram.jpg", "On brand social content for Houser Raspberry Ranch"),
