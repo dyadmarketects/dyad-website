@@ -1,0 +1,98 @@
+<!--
+{
+  "title": "Website Accessibility for Small Businesses: Where to Start",
+  "seo_title": "Website Accessibility for New Mexico Small Businesses",
+  "description": "How to make a small business website accessible: what the ADA guidance says, the WCAG basics, quick checks you can run today and why overlay widgets fall short.",
+  "slug": "website-accessibility-small-business",
+  "target_query": "how to make a small business website accessible",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "service": "web-design",
+  "tags": ["Web design", "Accessibility", "ADA", "Small business", "New Mexico"],
+  "image": "images/blog/website-accessibility-small-business-card.webp",
+  "image_alt": "Lavender graphic with the headline Make your website accessible to every visitor next to a sample web page labeled with captions on video, image alt text, labeled form fields and a visible keyboard focus ring around a pink Book a call button",
+  "summary": [
+    "An accessible website works for people who use screen readers, keyboards, captions or zoom. The CDC says more than 1 in 4 U.S. adults have some type of disability.",
+    "The Department of Justice says the ADA applies to businesses' websites but has no detailed rule for them; it points to WCAG as helpful guidance. WCAG 2.2 Level AA is a sensible target.",
+    "Start with the fixes that matter most: color contrast, alt text, keyboard access, labeled forms, captions and clear headings.",
+    "An overlay widget won't make a site compliant on its own. Accessibility has to be built into the design and code."
+  ],
+  "faq": [
+    ["Does the ADA apply to my small business website?", "The Department of Justice says businesses open to the public must make what they offer accessible, and that this includes their websites. It has no detailed web rule for private businesses and points to standards like WCAG as helpful guidance. For a legal answer about your situation, talk to an attorney."],
+    ["What WCAG level should a small business aim for?", "Level AA is the common target. It includes the basics most visitors rely on, like enough color contrast, keyboard access and captions, and it's the level the Justice Department adopted for state and local government websites. W3C recommends using the latest version, WCAG 2.2."],
+    ["Will an accessibility widget or overlay make my site compliant?", "Not by itself. In 2025 the FTC ordered one overlay company to pay $1 million over claims that its plug-in could make any website WCAG compliant. Problems like missing labels, poor contrast or keyboard traps need to be fixed in the site itself."],
+    ["How can I check my own website for accessibility problems?", "Try navigating it with only the Tab and Enter keys, zoom the browser to 200 percent, check that every meaningful image has alt text and every form field has a visible label, and run a free automated checker. W3C's Easy Checks guide walks through more of these step by step."]
+  ]
+}
+-->
+<p>Making a small business website accessible means making sure people can use it however they browse: with a screen reader, with only a keyboard, with captions, or zoomed in on a phone. The biggest wins are usually simple. Give text enough contrast, write alt text for meaningful images, make every button and link work from the keyboard, label your form fields, caption your videos and use real headings. That's a solid start for most local business sites.</p>
+
+<p>It isn't a niche concern. The <a href="https://www.cdc.gov/disability-and-health/articles-documents/disability-impacts-all-of-us-infographic.html" target="_blank" rel="noopener">CDC says more than 1 in 4 U.S. adults</a> have some type of disability. Below is what the law and the standards say, the fixes that matter most, a few checks you can run yourself this afternoon, and why the one-click widgets you've probably seen advertised aren't the shortcut they claim to be.</p>
+
+<h2>What does the ADA say about business websites?</h2>
+
+<p>In 2022 the Department of Justice published <a href="https://www.ada.gov/resources/web-guidance" target="_blank" rel="noopener">guidance on web accessibility and the ADA</a>. It says businesses open to the public have to give people with disabilities full and equal access to their goods and services, and that the Department has long taken the position that this includes what they offer online. It also says plainly that there's no regulation setting detailed web standards for businesses. Businesses have some flexibility in how they get there, and the guidance names existing standards like WCAG as helpful guidance.</p>
+
+<p>Government sites are different. In 2024 the Department adopted a rule requiring state and local governments to meet WCAG 2.1 Level AA, and its <a href="https://www.ada.gov/resources/small-entity-compliance-guide" target="_blank" rel="noopener">compliance guide</a> lists the deadlines. That rule also reaches private companies providing web content or apps to a city or county on its behalf, so if you build for or sell through a local government in New Mexico, ask what they expect from you.</p>
+
+<p>We're a design studio, not a law firm, so treat this as background, not legal advice. If you have a specific legal question, an attorney is the right call.</p>
+
+<h2>What is WCAG, and which level should you aim for?</h2>
+
+<p>WCAG, the Web Content Accessibility Guidelines, is the standard almost everyone uses. According to the <a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">W3C's WCAG overview</a>, the current version is <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">WCAG 2.2</a>, published in October 2023, and it's backward compatible, so meeting 2.2 also meets 2.1 and 2.0. Its guidelines sit under four principles: content should be perceivable, operable, understandable and robust.</p>
+
+<p>Each guideline has testable success criteria at three levels: A, AA and AAA. For a small business, <strong>Level AA</strong> is the sensible target. It covers the everyday basics most visitors rely on, and it's the level the Justice Department picked for government sites. AAA is stricter and usually reserved for specific situations.</p>
+
+<h2>The accessibility fixes that matter most</h2>
+
+<p>The barriers the Justice Department's guidance calls out are the same ones that show up on small business sites again and again. Here's where to start.</p>
+
+<h3>1. Color contrast</h3>
+<p>Light gray text on white, or white text on a pale photo, is hard for many people to read, and on a phone in the New Mexico sun it's hard for everyone. WCAG AA asks for a contrast ratio of at least 4.5 to 1 for normal text and 3 to 1 for large text. Free contrast checkers will tell you in seconds whether your colors pass. If your brand colors are bright, you don't have to drop them. Use them for backgrounds, shapes and big headlines, and pair them with dark or white text that passes.</p>
+
+<h3>2. Don't use color alone</h3>
+<p>If a form error only turns a field red, or a chart only uses color to tell lines apart, some visitors will miss it. Add a word, an icon or a pattern too.</p>
+
+<h3>3. Alt text for meaningful images</h3>
+<p>Screen readers read an image's alt text out loud. Describe what the image is there to show: "Owner pouring red chile over enchiladas in our kitchen" beats "food photo" or a file name. Purely decorative images should have empty alt text so screen readers skip them. If you're using real photos of your team and work (and you should be, as we cover in <a href="/blog/real-photos-vs-stock-photos-website">why real photos beat stock photos</a>), good alt text helps those photos work for every visitor.</p>
+
+<h3>4. Everything works from the keyboard</h3>
+<p>Some people can't use a mouse. Every menu, button, link and form on your site should work with the Tab, Enter and arrow keys, in a sensible order, and you should always be able to see where you are. That visible outline around the focused item is called the focus indicator. Designers sometimes remove it because it looks "messy." Please don't. Style it to match your brand instead.</p>
+
+<h3>5. Labeled forms with clear errors</h3>
+<p>Your contact or booking form is where leads come in, so it's worth getting right. Every field needs a visible label (placeholder text that disappears when you type isn't enough), required fields should be marked, and error messages should say what went wrong and how to fix it.</p>
+
+<h3>6. Captions and transcripts for video</h3>
+<p>Captions help people who are deaf or hard of hearing, and they also help everyone watching on a phone with the sound off. Most video platforms can generate captions automatically. Review them before you publish, because auto captions often stumble on names, places and Spanish words, which matters a lot in New Mexico.</p>
+
+<h3>7. Real headings and clear link text</h3>
+<p>Screen reader users often jump from heading to heading to scan a page, the same way sighted visitors skim. Use one main heading per page and real H2 and H3 headings in order, not just bold text. And make links make sense on their own: "See our catering menu" is useful out of context, while "click here" isn't.</p>
+
+<h3>8. Zoom, motion and phones</h3>
+<p>Pages should still work when someone zooms to 200 percent, without text getting cut off. Animation is fine, but respect the reduced motion setting people can turn on in their phone or computer. On our own case study pages, the animated intros are skipped automatically for visitors who have that setting on.</p>
+
+<h2>How to check your own website in 15 minutes</h2>
+
+<p>You don't need special software to find the most common problems. Try these on your homepage and your contact page:</p>
+
+<ol>
+  <li><strong>Unplug the mouse.</strong> Press Tab over and over. Can you reach every link and button? Can you always see where you are? Can you fill out and submit your form?</li>
+  <li><strong>Zoom to 200 percent.</strong> Hold Ctrl (or Command on a Mac) and press the plus key a few times. Does everything still fit and read clearly?</li>
+  <li><strong>Check your images.</strong> Run a free automated checker (there are several browser extensions) and look for missing alt text, low contrast and unlabeled form fields.</li>
+  <li><strong>Watch one video muted.</strong> Are there captions, and are they accurate?</li>
+  <li><strong>Read your headings.</strong> Does the page make sense if you only read the headings in order?</li>
+</ol>
+
+<p>The W3C's <a href="https://www.w3.org/WAI/test-evaluate/easy-checks/" target="_blank" rel="noopener">Easy Checks guide</a> walks through more of these step by step. Keep in mind that automated tools only catch part of the picture. They can tell you alt text is missing, but not whether the alt text you wrote actually describes the image.</p>
+
+<h2>Do accessibility overlay widgets work?</h2>
+
+<p>You've probably seen ads for a plug-in that promises to make any site accessible with one line of code. Be careful. In 2025 the Federal Trade Commission <a href="https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million" target="_blank" rel="noopener">finalized an order requiring accessiBe to pay $1 million</a>, alleging its claims that its widget could make any website WCAG compliant were false, misleading or unsubstantiated.</p>
+
+<p>The reason is simple. A widget sits on top of your site, but most barriers live in the site itself: how the forms are coded, the colors your designer chose, whether the menu works from a keyboard. Those have to be fixed at the source. A toolbar can't write meaningful alt text for your photos or caption your videos accurately.</p>
+
+<h2>Building accessibility in from the start</h2>
+
+<p>The cheapest time to get accessibility right is when a site is designed. Choosing colors that pass contrast, planning headings, writing alt text alongside the copy and testing with a keyboard before launch costs far less than fixing a finished site later. It also tends to make a site better for everyone: clearer copy, easier forms and pages that load and read well on phones. Accessible sites also tend to line up with good SEO habits like descriptive headings and image text, which we touch on in <a href="/blog/website-copy-that-ranks-and-converts">how to write website copy that ranks and converts</a>.</p>
+
+<p>If your site is older, start with the pages that matter most: the homepage, your services or menu, and the contact or booking form. If the checks above turn up a long list along with other problems, it may be time to look at our <a href="/blog/signs-website-costing-customers">signs your website is costing you customers</a>. And if you'd like help building a site that works for every visitor, take a look at our <a href="/web-design">web design and development services</a> for Albuquerque and New Mexico businesses.</p>
