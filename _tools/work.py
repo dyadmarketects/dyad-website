@@ -14,6 +14,95 @@ The newest case study goes first; /work lists them in this order.
 
 WORK = [
 dict(
+    slug="alpha-primate",
+    client="Alpha Primate Ent.",
+    title='Alpha Primate Ent.: album art that <span class="script">keeps giving</span>',
+    plain_title="Alpha Primate Ent.: album art that keeps giving",
+    seo_title="Album Cover Art & 3D Characters Case Study | Alpha Primate",
+    description="How DYAD turned four Albuquerque hip hop artists into rigged 3D characters for Alpha Primate Ent.'s album covers, stage visuals and social content.",
+    service="video-photo-production",
+    date="2026-12-24",
+    updated="2026-12-24",
+    image="images/alpha-primate-card.webp",
+    image_alt="The Risk and B+ Life album covers for Alpha Primate Ent. side by side, featuring 3D characters of the label's artists",
+    tags=["Album Art", "3D Characters", "Motion Graphics", "Stage Visuals"],
+    videos=[
+        dict(kind="film", src="videos/alpha-primate-live-logo.mp4", poster="images/work/alpha-primate/live-logo-poster.webp", w=720, h=404,
+             label="The Alpha Primate 3D logo projected on the stage screens during a live show"),
+        dict(kind="tall", src="videos/alpha-primate-truth-visualizer.mp4", poster="images/work/alpha-primate/truth-visualizer-poster.webp", w=720, h=1280,
+             label="The T.R.U.T.H. looping visualizer, built around a 3D model of TRUTH's necklace"),
+    ],
+    gallery_kicker="From real life to 3D",
+    gallery_wide=True,
+    gallery=[
+        dict(src="images/work/alpha-primate/ciryus-photo-to-3d.webp", w=1288, h=800, alt="Reference photo of Ciryus The Modern Marvel in face paint and a red hat beside his 3D character",
+             caption="Ciryus The Modern Marvel: reference photo and 3D character."),
+        dict(src="images/work/alpha-primate/jdot-photo-to-3d.webp", w=1288, h=800, alt="Reference photo of J-Dot in a Spurs jersey on stage beside his 3D character",
+             caption="J-Dot: reference photo and 3D character."),
+        dict(src="images/work/alpha-primate/semaj-photo-to-3d.webp", w=1288, h=800, alt="Reference photo of Semaj The Monsta beside his 3D character",
+             caption="Semaj The Monsta: reference photo and 3D character."),
+        dict(src="images/work/alpha-primate/truth-photo-to-3d.webp", w=1288, h=800, alt="Reference photo of TRUTH in a green hoodie and sunglasses beside his seated 3D character",
+             caption="TRUTH: reference photo and 3D character."),
+        dict(src="images/work/alpha-primate/paper-photo-to-cover.webp", w=1288, h=800, alt="A crumpled sheet of notebook paper on a wood floor beside the crumpled paper in the B+ Life cover",
+             caption="A crumpled sheet of notebook paper, and the paper on the B+ Life cover."),
+        dict(src="images/work/alpha-primate/pendant-photo-to-cover.webp", w=1288, h=800, alt="The Alpha Primate Entertainment pendant on a chain beside the gorilla's matching medallion on the B+ Life cover",
+             caption="The Alpha Primate pendant, and the gorilla's medallion on the B+ Life cover."),
+    ],
+    summary=[
+        "Two album covers for Albuquerque hip hop label Alpha Primate Ent.: \"B+ Life\" and \"Risk\".",
+        "Vince photographed the artists and turned them into rigged 3D characters he can pose for covers and animate for social media, YouTube and the stage.",
+        "The label's rotating 3D logo, now projected at their shows, was turned around in minutes.",
+    ],
+    body="""
+<h2>The ask</h2>
+<p>Eduardo "Eddie" Carreon owns <a href="https://alphaprimateent.com/alpha-primate-ent" target="_blank" rel="noopener">Alpha Primate Ent.</a>, a hip hop record label in Albuquerque. He reached out to DYAD for graphic design: covers for two of the label's latest album releases, "B+ Life" and "Risk".</p>
+<p>A lot of the label's peers and competition use AI prompts for their record designs. Alpha Primate's covers went a different way: built around the real artists, by a local artist and graphic designer.</p>
+
+<h2>Starting with the real artists</h2>
+<p>Vince went to the label's concert with his camera to catch the artists in action, and photographed each of them for reference. Those photos became rigged 3D characters of Ciryus The Modern Marvel, J-Dot, Semaj The Monsta and TRUTH.</p>
+<p>A rigged character is a 3D model with a skeleton inside, so it can be posed and animated like a digital puppet. That's what made the covers possible, and it's why the project keeps paying off long after release day.</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:28px 0 30px">
+<figure style="margin:0"><video muted loop playsinline preload="none" data-autoplay poster="/images/work/alpha-primate/ciryus-3d-poster.webp" width="640" height="800" aria-label="Ciryus The Modern Marvel's 3D character in motion" style="display:block;width:100%;height:auto;border-radius:14px;background:#0a0a0a"><source src="/videos/alpha-primate-ciryus-3d.mp4" type="video/mp4"></video><figcaption>Ciryus The Modern Marvel</figcaption></figure>
+<figure style="margin:0"><video muted loop playsinline preload="none" data-autoplay poster="/images/work/alpha-primate/jdot-3d-poster.webp" width="640" height="800" aria-label="J-Dot's 3D character in motion" style="display:block;width:100%;height:auto;border-radius:14px;background:#0a0a0a"><source src="/videos/alpha-primate-jdot-3d.mp4" type="video/mp4"></video><figcaption>J-Dot</figcaption></figure>
+<figure style="margin:0"><video muted loop playsinline preload="none" data-autoplay poster="/images/work/alpha-primate/truth-3d-poster.webp" width="640" height="800" aria-label="TRUTH's 3D character posed seated" style="display:block;width:100%;height:auto;border-radius:14px;background:#0a0a0a"><source src="/videos/alpha-primate-truth-3d.mp4" type="video/mp4"></video><figcaption>TRUTH</figcaption></figure>
+</div>
+
+<h2>Building the covers</h2>
+<p>With the characters rigged, Vince posed each artist for the scene and built the rest in 3D: a model of the label's mascot, a gorilla wearing the Alpha Primate chain, plus additional 3D assets to fill out each scene. Then he brought everything into Photoshop to finish it by hand, with alpha channels, shadows, placed objects, type and graphic assets.</p>
+<p>"Risk" puts Ciryus on a tightrope above a downtown street, with J-Dot crouched behind him. "B+ Life" gathers Ciryus, Jdot Da Maniac and Semaj The Monsta around the gorilla.</p>
+<figure class="inline-img"><img src="/images/work/alpha-primate/covers.webp" alt="The Risk album cover with Ciryus on a tightrope over a downtown street, next to the B+ Life cover with three artists around a gorilla in an Alpha Primate chain" width="1600" height="800" loading="lazy" decoding="async"><figcaption>The "Risk" and "B+ Life" covers.</figcaption></figure>
+
+<h2>A gift that keeps giving</h2>
+<p>Because the characters are rigged, they don't stop at the cover. The same models power animations for the label's social media and YouTube, projected visualizer loops for their live performances, and new social animations whenever the label needs them. Vince calls it a gift that keeps giving: it lets Alpha Primate build well beyond the record cover.</p>
+<p>The vertical T.R.U.T.H. loop at the top of this page is one of them, a visualizer built around a 3D model of TRUTH's necklace.</p>
+
+<h2>A 3D logo for the stage</h2>
+<p>Vince also turned the Alpha Primate logo into a rotating 3D animation, with a turnaround of minutes. The label now projects it on the stage screens in front of their audience during their hip hop performances.</p>
+<figure style="margin:26px auto 30px;max-width:320px"><video muted loop playsinline preload="none" data-autoplay poster="/images/work/alpha-primate/3d-logo-poster.webp" width="440" height="440" aria-label="The rotating 3D Alpha Primate logo" style="display:block;width:100%;height:auto;border-radius:14px;background:#fff;box-shadow:0 16px 40px rgba(0,0,0,.14)"><source src="/videos/alpha-primate-3d-logo.mp4" type="video/mp4"></video><figcaption style="text-align:center">The rotating 3D logo.</figcaption></figure>
+
+<h2>Why a local artist instead of a prompt</h2>
+<ul>
+<li><strong>It's really them.</strong> The covers start from photos of the actual artists, not a prompted look-alike.</li>
+<li><strong>The work keeps working.</strong> The same characters, mascot and scenes are ready for social posts, YouTube and the stage.</li>
+<li><strong>Someone who was in the room.</strong> The art comes from a local designer who watched them perform.</li>
+</ul>
+
+<h2>Desert Mirage Textile: knowing where a logo will live</h2>
+<p>Eddie also owns <a href="https://www.instagram.com/desert_mirage_textile/" target="_blank" rel="noopener">Desert Mirage Textile</a>, a textile printing company. He sent Vince an AI generated logo and asked if he could animate it.</p>
+<p>The animation itself was the easy part. The value was knowing where Eddie would show his logo, on social media and YouTube. Vince delivered the animated logo in a matter of minutes, in the right dimensions for each use, with instructions for when to use each version.</p>
+<div style="display:grid;grid-template-columns:.8fr .5625fr;gap:14px;align-items:end;margin:28px 0 30px">
+<figure style="margin:0"><video muted loop playsinline preload="none" data-autoplay poster="/images/work/alpha-primate/dm45-poster.webp" width="640" height="800" aria-label="The Desert Mirage Textile logo animation in a 4:5 feed format" style="display:block;width:100%;height:auto;border-radius:14px;background:#0a0a0a"><source src="/videos/desert-mirage-logo-4x5.mp4" type="video/mp4"></video><figcaption>4:5 for the feed</figcaption></figure>
+<figure style="margin:0"><video muted loop playsinline preload="none" data-autoplay poster="/images/work/alpha-primate/dm916-poster.webp" width="540" height="960" aria-label="The Desert Mirage Textile logo animation in a 9:16 vertical format" style="display:block;width:100%;height:auto;border-radius:14px;background:#0a0a0a"><source src="/videos/desert-mirage-logo-9x16.mp4" type="video/mp4"></video><figcaption>9:16 for vertical video</figcaption></figure>
+</div>
+<p>Just as important was what Vince didn't sell. Desert Mirage does textile printing, not embroidery, so there was no pitch to vectorize the logo for embroidery he'd never use. Eddie wants to wear his logo in a way that shows customers what he can do, and the work was built around that.</p>
+<p>That's the value of working with an ethical, non-pushy owner of a business: not a sales rep and not a design pusher, but a trained and tenured digital marketing professional who builds around what your business actually needs.</p>
+
+<h2>What he said</h2>
+<blockquote><p>&ldquo;Vince is amazing! I can’t tell you how much I go to this guys for graphic because he came bring ideas to life! Amazing person as well he nice and over all very pleasant ti talk to! I wouldn’t go ai anymore because this guy this already a machine and creates flawless content! Please from someone who owns two business I don’t think i will ever go back to regular designers again!&rdquo;</p><cite>Eduardo Carreon, owner of Alpha Primate Ent. and Desert Mirage Textile</cite></blockquote>
+<p>Need album art, stage visuals or content that keeps working after launch? <a href="/video-photo-production">See our video and photo production services</a> or book a call below.</p>
+""",
+),
+dict(
     slug="dsi-nmtie-2026",
     client="DSI at NMTIE 2026",
     title='DSI at NMTIE 2026: a high school gym you could <span class="script">walk into</span>',
