@@ -16,6 +16,72 @@ The newest case study goes first; /work lists them in this order.
 
 WORK = [
 dict(
+    slug="dsi-ai-lunch-learn",
+    hero=dict(img="images/work/hero/dsi-ai-lunch-learn.webp", video="videos/hero/dsi-ai-lunch-learn.mp4"),
+    client="DSI AI Lunch & Learn",
+    title='DSI&rsquo;s AI Lunch &amp; Learn: a full room, <span class="script">no pitch</span>',
+    plain_title="DSI's AI Lunch & Learn: a full room, no pitch",
+    seo_title="B2B Lead Generation Event Case Study | DSI AI Lunch & Learn",
+    description="How Vince filled DSI's showroom with about 50 Albuquerque business leaders by pairing a free AI Lunch & Learn with DSI's partner Christmas party.",
+    service="social-media-marketing",
+    date="2026-12-24",
+    updated="2026-12-24",
+    image="images/dsi-ai-lunch-learn-card.webp",
+    image_alt="A packed DSI showroom watching an AI Lunch and Learn presentation on a big screen, beside DSI's Christmas Soirée and Mixer invite email",
+    tags=["Lead Generation", "Event Strategy", "Email Marketing", "Partnerships", "PR"],
+    videos=[],
+    gallery_kicker="The day, start to finish",
+    gallery_wide=True,
+    gallery=[
+        dict(src="images/work/dsi-ai-lunch-learn/showroom-overhead.webp", w=1600, h=1200, alt="Overhead view of DSI's showroom filled with attendees at tables during the AI Lunch and Learn",
+             caption="The showroom, booked to capacity for the AI Lunch & Learn."),
+        dict(src="images/work/dsi-ai-lunch-learn/session-in-progress.webp", w=1600, h=1200, alt="Attendees watching the AI Lunch and Learn presentation on a large screen at the front of DSI's showroom",
+             caption="The session in progress on DSI's own screens."),
+        dict(src="images/work/dsi-ai-lunch-learn/christmas-soiree-mixer.webp", w=1000, h=1334, alt="Guests mingling under the Christmas Soirée graphic on a video wall at DSI's partner Christmas party",
+             caption="The Christmas Soirée & Mixer that followed."),
+        dict(src="images/work/dsi-ai-lunch-learn/raffle-printer-winner.webp", w=1000, h=1334, alt="Vince King with a raffle winner holding an Epson printer in front of a video wall",
+             caption="Vince with a raffle winner and an Epson printer."),
+    ],
+    summary=[
+        "As DSI's Marketing Manager, Vince brought WSI Web Enhancers' free monthly AI Lunch & Learn into DSI's showroom and timed it to lead straight into DSI's invite only partner Christmas party.",
+        "Personalized email blasts from DSI's CRM, sent to its book of business and contacts from past events like NMTIE, booked the session to capacity with about 50 local business owners and managers.",
+        "The goal was pressure free lead generation: new prospects in a room with DSI's team and its already happy customers. WSI's press release about the day was picked up by KRQE, AP News and many more outlets.",
+    ],
+    body="""
+<h2>The idea</h2>
+<p><a href="https://www.wsiwebenhancers.com/" target="_blank" rel="noopener">WSI Web Enhancers</a>, owned by Jukka Jumisko, hosts a free AI Lunch &amp; Learn every month. As <a href="https://www.dsinm.com" target="_blank" rel="noopener">DSI</a>'s Marketing Manager, Vince saw a chance to do more than host a room. He brought December's session to DSI's showroom in Albuquerque on December 9, 2026, and timed it to lead right into DSI's annual partner appreciation Christmas party, a VIP, invite only evening. Anyone who came to learn could stay and celebrate with DSI's employees and its current customers.</p>
+<blockquote><p>"This is an example of how my DYAD mind works: facilitating organic, memorable interactions for symbiotic growth."</p><cite>Vince King</cite></blockquote>
+<p>That's the DYAD approach in one event. Strategy and the human side aren't separate jobs. The fun was real, but it was also the plan.</p>
+
+<h2>Lead generation without a pitch</h2>
+<p>Vince's goal was pressure free lead generation for DSI's sales team, and positioning DSI as a credible technology expert in the Southwest. The strategy wasn't the party on its own. It was who ended up in the room together: new prospects, DSI's team and satisfied customers with raving reviews. In a room like that, conversations about products and services happen casually, and nobody has to be sold to.</p>
+<p>The event ran on DSI's own technology, too. DSI's A/V video walls and interactive whiteboard screens were on display and used to run the session, so guests saw the products working instead of hearing about them.</p>
+
+<h2>Filling the room</h2>
+<figure class="inline-img"><video style="display:block;width:100%;max-width:520px;height:auto;margin:0 auto;border-radius:14px;background:#0a0a0a" controls muted playsinline preload="none" poster="/images/blog/email-marketing-dsi-invite-poster.webp" width="850" height="826" aria-label="Scrolling through DSI's invite email for its Christmas Soirée and Mixer and AI Lunch and Learn, from the header to the footer"><source src="/videos/blog/email-marketing-dsi-invite-scroll.mp4" type="video/mp4"></video><figcaption>The invite email, start to finish: the Christmas Soirée header, the RSVP and event details, then the AI Lunch &amp; Learn section.</figcaption></figure>
+<p>Vince promoted the day with personalized email blasts from DSI's CRM, sent to DSI's book of business and to contacts gathered at past events such as NMTIE, on top of WSI's regular attendees. One email carried both invitations: the Christmas Soirée &amp; Mixer up top, with the RSVP button and event details close behind, and the Lunch &amp; Learn in its own section with the time, place and free admission typed out as text.</p>
+<p>The greeting matched the reader. Partners were welcomed as partners, and education leaders who had stopped by DSI's booth at NMTIE 2026 were thanked for the visit.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:28px 0 30px">
+<figure style="margin:0"><img src="/images/work/dsi-ai-lunch-learn/email-invite-top.webp" alt="The top of the invite version for education leaders, thanking them for stopping by DSI's booth at NMTIE 2026" width="546" height="906" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.14)"><figcaption>The version for education leaders met at NMTIE.</figcaption></figure>
+<figure style="margin:0"><img src="/images/work/dsi-ai-lunch-learn/email-lunch-learn.webp" alt="The AI Lunch and Learn section of the invite email, with event details, a Reserve My Seat button and a photo from a past session" width="546" height="906" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.14)"><figcaption>The AI Lunch &amp; Learn section.</figcaption></figure>
+</div>
+<p>The session booked to capacity, with about 50 local business owners and managers in DSI's showroom.</p>
+<p>Want the playbook behind the email? Our post on <a href="/blog/email-marketing-basics-local-business">email marketing basics for local businesses</a> walks through it, and <a href="/blog/lead-generation-event-lessons">lead generation event lessons</a> covers the event side.</p>
+
+<h2>The coverage</h2>
+<p>WSI's outreach turned the day into a press release on EIN Presswire, "50 Albuquerque Business Leaders Pack DSI Showroom to See How Local Companies Use AI," published December 18, 2026. It ran on <a href="https://www.krqe.com/business/press-releases/ein-presswire/963510546/50-albuquerque-business-leaders-pack-dsi-showroom-to-see-how-local-companies-use-ai" target="_blank" rel="noopener">KRQE</a>, KTSM, <a href="https://apnews.com/press-release/ein-presswire-newsmatics/press-release-2f4a345c2502cdcc5f3df9d729130ecd" target="_blank" rel="noopener">AP News</a>, <a href="https://natlawreview.com/press-releases/50-albuquerque-business-leaders-pack-dsi-showroom-see-how-local-companies" target="_blank" rel="noopener">National Law Review</a>, The Albuquerque Times, The Santa Fe Tribune, New Mexico Ledger and more. Vince says 261 other outlets nationwide carried it too.</p>
+<blockquote><p>"No hype. No 'someday.' Real businesses showing how AI is already saving them hours."</p><cite>Vince King, quoted in the release</cite></blockquote>
+
+<h2>Why it worked</h2>
+<ul>
+  <li><strong>Collaboration over competition.</strong> WSI brought the content and its audience. DSI brought the room, the screens and its customers. Each side brought what the other needed.</li>
+  <li><strong>Intentional timing.</strong> Ending the session as the party began gave people a reason to stay and keep talking.</li>
+  <li><strong>The right people in one room.</strong> Prospects heard about DSI from its own happy customers, not from a sales deck.</li>
+  <li><strong>A list built with permission.</strong> Contacts gathered from DSI's customers and past events meant one personalized email could reach the right people.</li>
+</ul>
+""",
+),
+dict(
     slug="southwest-llama-rescue",
     hero=dict(img="images/work/hero/southwest-llama-rescue.webp", video="videos/hero/southwest-llama-rescue.mp4", pos="70% 50%"),
     client="Southwest Llama Rescue",
