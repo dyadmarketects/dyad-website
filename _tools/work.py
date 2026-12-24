@@ -5,6 +5,8 @@ Each entry needs: slug, client, title, seo_title (60 chars or fewer), descriptio
 service (a key of SERVICES), date, updated, image (an images/*-card.webp with a matching -share.jpg),
 image_alt, live_url and live_label (optional: the client's live site), before/after (optional paths for the slider; the slider only shows
 when both files exist), videos, and body (HTML). Never invent results, numbers or quotes.
+Hero (required for new case studies): hero=dict(img=..., video=optional short muted loop, pos=optional object-position):
+a full-bleed, dynamic shot or loop from the project behind the title, under the DYAD gradient overlay.
 Optional: mockup (multi-device render shown overlapping the hero) and screens (desktop and mobile
 screenshot strips, stacked top to bottom; size the columns so both strips end at about the same height),
 gallery (photos with captions). Video kinds: desktop (browser frame), phone (phone frame), film (plain rounded
@@ -15,6 +17,7 @@ The newest case study goes first; /work lists them in this order.
 WORK = [
 dict(
     slug="alpha-primate",
+    hero=dict(img="images/work/hero/alpha-primate.webp", video="videos/hero/alpha-primate.mp4", pos="60% 40%"),
     client="Alpha Primate Ent.",
     title='Alpha Primate Ent.: album art that <span class="script">keeps giving</span>',
     plain_title="Alpha Primate Ent.: album art that keeps giving",
@@ -114,6 +117,7 @@ dict(
 ),
 dict(
     slug="dsi-nmtie-2026",
+    hero=dict(img="images/work/hero/dsi-nmtie-2026.webp", video="videos/hero/dsi-nmtie-2026.mp4", pos="60% 50%"),
     client="DSI at NMTIE 2026",
     title='DSI at NMTIE 2026: a high school gym you could <span class="script">walk into</span>',
     plain_title="DSI at NMTIE 2026: a high school gym you could walk into",
@@ -199,6 +203,7 @@ dict(
 ),
 dict(
     slug="gorman-industries",
+    hero=dict(img="images/work/hero/gorman-industries.webp", video="videos/hero/gorman-industries.mp4"),
     client="Gorman Industries",
     title='Gorman Industries: 75 years, <span class="script">realigned</span>',
     plain_title="Gorman Industries: 75 years, realigned",
@@ -278,6 +283,7 @@ dict(
 ),
 dict(
     slug="chesterton-academy",
+    hero=dict(img="images/work/hero/chesterton-academy.webp", video="videos/hero/chesterton-academy.mp4", pos="60% 45%"),
     client="Chesterton Academy of Albuquerque",
     title='Chesterton Academy: a brand film in <span class="script">two weeks</span>',
     plain_title="Chesterton Academy: a brand film in two weeks",
@@ -321,6 +327,7 @@ dict(
 ),
 dict(
     slug="valley-of-the-mills",
+    hero=dict(img="images/work/hero/valley-of-the-mills.webp", video="videos/hero/valley-of-the-mills.mp4", pos="65% 40%"),
     client="Valley of the Mills Association",
     title='Valley of the Mills: a tour becomes a <span class="script">movement</span>',
     plain_title="Valley of the Mills: a tour becomes a movement",
@@ -369,6 +376,7 @@ dict(
 ),
 dict(
     slug="houser-raspberry-ranch",
+    hero=dict(img="images/work/hero/houser-raspberry-ranch.webp", video="videos/hero/houser-raspberry-ranch.mp4"),
     client="Houser Raspberry Ranch",
     title='Houser Raspberry Ranch: a Mora Valley <span class="script">landmark</span>, rebuilt',
     plain_title="Houser Raspberry Ranch: a Mora Valley landmark, rebuilt",
@@ -418,6 +426,7 @@ dict(
 ),
 dict(
     slug="jerky-fixx",
+    hero=dict(img="images/work/jerky-fixx/final-hero.webp", pos="75% 50%"),
     client="Jerky Fixx",
     title='Jerky Fixx: a jerky website that <span class="script">erupts</span>',
     plain_title="Jerky Fixx: a jerky website that erupts",
@@ -484,6 +493,7 @@ dict(
 ),
 dict(
     slug="rio-rancho-events-center",
+    hero=dict(img="images/work/hero/rio-rancho-events-center.webp", video="videos/hero/rio-rancho-events-center.mp4", pos="65% 50%"),
     client="Rio Rancho Events Center",
     title='Rio Rancho Events Center: show graphics for the <span class="script">big</span> screens',
     plain_title="Rio Rancho Events Center: show graphics for the big screens",
@@ -545,6 +555,7 @@ dict(
 ),
 dict(
     slug="lumanta",
+    hero=dict(img="images/work/hero/lumanta.webp", video="videos/hero/lumanta.mp4", pos="60% 50%"),
     client="Lumanta",
     title='Lumanta: an immersive website for a <span class="script">mindful</span> app',
     plain_title="Lumanta: an immersive website for a mindful app",
