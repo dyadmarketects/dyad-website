@@ -33,6 +33,7 @@ URLs are extensionless (`/web-design` serves `web-design.html`). Blog posts live
 
 ## Case studies (`/work/<slug>`)
 - Defined in `_tools/work.py` (newest first), built by `build_work()` in `_tools/blog.py`, which also builds the `/work/` hub that lists them all (sitemap entries included). Case study breadcrumbs go Home / Case studies / client. Never invent results, numbers or quotes.
+- Every case study has a full-bleed hero (`hero=dict(img=..., video=..., pos=...)` in `_tools/work.py`, Vince's rule, Dec 2026): a dynamic, engaging shot or short muted loop from the project behind the title, under the DYAD gradient overlay (pink, magenta and lavender wash plus an ink fade on the text side) so the text stays legible. Loops live in `videos/hero/<slug>.mp4` (a few seconds, no audio, under about 1 MB), stills in `images/work/hero/<slug>.webp`. The loop plays only while on screen and never for reduced motion.
 - Case studies can use `gallery_kicker` (label above the photos) and `gallery_wide=True` (two columns, images uncropped, for landscape slides), and a video entry can set `controls=True` to show a play button instead of autoplaying (use it for long or third-party footage such as the KRQE segment).
 - Each case study also gets a homepage Selected Work accordion item (Immerse opens the case study) and a card on its service page's work section.
 - The Projects dropdown in every header holds one Case Studies link (to `/work/`), written by `build_work_menus()` between `<!--dd:work-->` markers; phone menus have a Case Studies link too.

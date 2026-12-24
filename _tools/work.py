@@ -5,6 +5,8 @@ Each entry needs: slug, client, title, seo_title (60 chars or fewer), descriptio
 service (a key of SERVICES), date, updated, image (an images/*-card.webp with a matching -share.jpg),
 image_alt, live_url and live_label (optional: the client's live site), before/after (optional paths for the slider; the slider only shows
 when both files exist), videos, and body (HTML). Never invent results, numbers or quotes.
+Hero (required for new case studies): hero=dict(img=..., video=optional short muted loop, pos=optional object-position):
+a full-bleed, dynamic shot or loop from the project behind the title, under the DYAD gradient overlay.
 Optional: mockup (multi-device render shown overlapping the hero) and screens (desktop and mobile
 screenshot strips, stacked top to bottom; size the columns so both strips end at about the same height),
 gallery (photos with captions). Video kinds: desktop (browser frame), phone (phone frame), film (plain rounded
@@ -14,7 +16,83 @@ The newest case study goes first; /work lists them in this order.
 
 WORK = [
 dict(
+    slug="southwest-llama-rescue",
+    hero=dict(img="images/work/hero/southwest-llama-rescue.webp", video="videos/hero/southwest-llama-rescue.mp4", pos="70% 50%"),
+    client="Southwest Llama Rescue",
+    title='Southwest Llama Rescue: a hand drawn heart, <span class="script">kept</span>',
+    plain_title="Southwest Llama Rescue: a hand drawn heart, kept",
+    seo_title="Nonprofit Logo Design Case Study | Southwest Llama Rescue",
+    description="How DYAD turned Southwest Llama Rescue's hand drawn llama sketch into a finished logo system: two layouts, three colorways, social icons and a use guide.",
+    service="branding-logo-design",
+    date="2026-12-24",
+    updated="2026-12-24",
+    image="images/southwest-llama-rescue-card.webp",
+    image_alt="The rescue's original red pen sketch of two llamas inside a heart, beside the finished Southwest Llama Rescue logo in brown, teal and marigold",
+    tags=["Logo Design", "Nonprofit", "Brand Identity", "Logo Use Guide"],
+    before="images/work/southwest-llama-rescue/before-sketch.webp",
+    before_label="The original sketch",
+    after="images/work/southwest-llama-rescue/after-logo.webp",
+    after_label="The finished logo",
+    compare_alt="Southwest Llama Rescue llamas inside a heart",
+    videos=[],
+    gallery_kicker="Concept mockups from the proposal",
+    gallery_wide=True,
+    gallery=[
+        dict(src="images/work/southwest-llama-rescue/mockup-volunteer-shirt.webp", w=1275, h=1066, alt="Concept mockup of the Southwest Llama Rescue logo embroidered on the left chest of a tan work shirt",
+             caption="Concept mockup: left chest embroidery on a volunteer work shirt."),
+        dict(src="images/work/southwest-llama-rescue/mockup-ranch-gate.webp", w=1600, h=641, alt="Concept mockup of a deep teal Southwest Llama Rescue sign hung on a wooden ranch gate",
+             caption="Concept mockup: a ranch gate sign."),
+        dict(src="images/work/southwest-llama-rescue/mockup-pledge-gifts.webp", w=1206, h=830, alt="Concept mockup of a canvas tote, camp mug and sticker with the Southwest Llama Rescue logo",
+             caption="Concept mockup: pledge drive gifts."),
+        dict(src="images/work/southwest-llama-rescue/mockup-website-header.webp", w=1600, h=648, alt="Concept mockup of a website header with the longform Southwest Llama Rescue logo and the line Give a rescued llama a place to call home",
+             caption="Concept mockup: a website header with the longform logo."),
+        dict(src="images/work/southwest-llama-rescue/mockup-social-profile.webp", w=962, h=861, alt="Concept mockup of a social media profile using the marigold Southwest Llama Rescue profile picture",
+             caption="Concept mockup: a social profile with the marigold profile picture."),
+        dict(src="images/work/southwest-llama-rescue/mockup-business-cards.webp", w=1185, h=843, alt="Concept mockup of Southwest Llama Rescue business cards on a sandy background",
+             caption="Concept mockup: business cards, shown with an earlier version of the type."),
+    ],
+    summary=[
+        "Southwest Llama Rescue, a New Mexico based nonprofit, came to DYAD through Market Max Ventures with a hand drawn logo its team already loved.",
+        "Vince kept the drawing's heart and the details the team cared about, and built a finished system around it: stacked and longform layouts in full color, Adobe brown and cream.",
+        "The handoff included two circle safe social profile pictures and a one page use guide volunteers can follow on their own.",
+    ],
+    body="""
+<h2>The ask</h2>
+<p><a href="https://www.marketmaxventures.com/" target="_blank" rel="noopener">Market Max Ventures</a> brought Vince in to design a logo for one of its clients, <a href="https://www.southwestllamarescue.net/" target="_blank" rel="noopener">Southwest Llama Rescue</a>. The brief described a New Mexico based nonprofit whose volunteers help owners who need to surrender llamas or alpacas, arrange foster care and transport, and find the animals good homes. Some need lifelong care.</p>
+<p>The rescue already had a logo someone had drawn by hand: a standing llama reaching for a sprig while a younger llama rests beside it, with three pen lines wrapped around them in the shape of a heart. They didn't want it replaced. They wanted people to recognize that same drawing on a ranch gate or next to a comment on their phone. For a group that runs on volunteers, a logo the volunteers can use themselves mattered as much as the artwork.</p>
+
+<h2>Keeping what the team loved</h2>
+<figure class="inline-img"><img src="/images/work/southwest-llama-rescue/sketch-and-tail.webp" alt="The rescue's original red pen sketch of two llamas inside a heart, beside a close up of the adult llama's tail with its outline traced in green" width="1600" height="800" loading="lazy" decoding="async"><figcaption>The original sketch, and the close up the team sent with the tail outlined.</figcaption></figure>
+<p>The rescue cared about the small marks in the llamas' fleece and the way the adult's tail curved against its body. The team even sent a close up with the tail traced. Vince treated that outline as an anatomy note, the kind of detail that disappears easily when a sketch gets cleaned up, and carried the gesture of the original pen strokes into the finished mark.</p>
+
+<h2>Finding a layout for the drawing</h2>
+<figure class="inline-img"><img src="/images/work/southwest-llama-rescue/name-studies.webp" alt="Two early studies: the rescue name arched over the heart, and the name split around it like a seal" width="1600" height="800" loading="lazy" decoding="async"><figcaption>Early studies: the name arched over the heart, and split around it like a seal.</figcaption></figure>
+<p>Vince explored the full name arched over the heart, divided around it like a seal, and placed beside or beneath the illustration. He also tried the opposite approach to scale: a close up of the adult touching its nose to the young llama's forehead, with the open space between their necks forming a heart. That study showed how far the symbol could be simplified. The final files kept the full body pair and their hand drawn heart.</p>
+<figure class="inline-img"><img src="/images/work/southwest-llama-rescue/nuzzle-study.webp" alt="Alternate concept page titled The heart in your original sketch, with the adult llama nuzzling the young llama so the space between their necks forms a heart" width="1600" height="1236" loading="lazy" decoding="async"><figcaption>An alternate concept study: the nuzzle, simplified down to a one ink emblem.</figcaption></figure>
+
+<h2>Two layouts, one drawing</h2>
+<figure class="inline-img"><img src="/images/work/southwest-llama-rescue/final-logos.webp" alt="The finished stacked Southwest Llama Rescue logo and the longform logo, both in full color" width="1600" height="800" loading="lazy" decoding="async"><figcaption>The finished stacked and longform logos in full color.</figcaption></figure>
+<p>In the longform logo, the illustration sits beside the name, giving the script "Southwest" room to stretch across a letterhead or an email signature. In the stacked logo, the name sits beneath the animals, with "LLAMA RESCUE" following a shallow curve at the base. Gresley Script and Marcellus were the type references: the script brings the personality, and the measured capitals say clearly what the organization is.</p>
+
+<h2>Color, contrast and the circle crop</h2>
+<figure class="inline-img"><img src="/images/work/southwest-llama-rescue/color-explorations.webp" alt="Color studies of the Southwest Llama Rescue logo in six colorways, including Adobe and Turquoise, River Turquoise, Mesa Earth, Juniper and Stone, Marigold on Adobe and Moonrise on Teal" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Color studies built from the rescue's own palette.</figcaption></figure>
+<p>Adobe brown holds the fine marks in the fleece. Deep teal carries the script, and marigold picks out the sprig and the rescue name. Alongside the full color artwork, Vince prepared single color Adobe and Cream versions so the team can choose the right one for light or dark surfaces.</p>
+<p>Social profile pictures get cropped into a circle, so the stacked logo was centered in its own square with room to spare. Vince recommended the marigold background as a consistent cue supporters can spot in a feed.</p>
+<figure class="inline-img"><img src="/images/work/southwest-llama-rescue/social-profiles.webp" alt="Two square social profile pictures: the stacked logo on marigold, and the full color logo on white" width="1600" height="800" loading="lazy" decoding="async"><figcaption>The two ready to upload profile pictures. Marigold is the recommended one.</figcaption></figure>
+
+<h2>A handoff volunteers can actually use</h2>
+<p>The final set included two logo layouts, three color treatments for each, and two ready framed social profile pictures. A one page guide shows volunteers which file to choose, when to send vector artwork to a vendor, and how to match the brand colors, so nobody has to email a designer to make a flyer.</p>
+<figure class="inline-img tall"><img src="/images/work/southwest-llama-rescue/logo-use-guide.webp" alt="The one page Southwest Llama Rescue logo use guide covering logo layouts, social profile pictures, PNG versus SVG files and brand colors" width="1236" height="1600" loading="lazy" decoding="async"><figcaption>The one page logo use guide.</figcaption></figure>
+<p>Project records show the design work, from the first look at the sketch to the final use guide, across four days in December 2026. The proposal also showed how the identity could look on a volunteer shirt, pledge drive gifts, a ranch gate sign, a website, business cards and an email signature. Those are concept mockups, shown below and labeled as such.</p>
+
+<h2>What the client said</h2>
+<blockquote><p>"We commissioned Vincent for a logo design on a project, and he really delivered. Not only was he able to get us what we asked for in a very short timeframe but the work was outstanding. He truly went above and beyond for us!"</p><cite>Andrew Whitehurst, Co-Founder, Market Max Ventures</cite></blockquote>
+<p>For Vince, the detail that best sums up the project is still the adult llama's tail. The rescue knew exactly how it should look, and the finished identity gives that same drawing a home on everything from a profile picture to a gate sign.</p>
+""",
+),
+dict(
     slug="alpha-primate",
+    hero=dict(img="images/work/hero/alpha-primate.webp", video="videos/hero/alpha-primate.mp4", pos="60% 40%"),
     client="Alpha Primate Ent.",
     title='Alpha Primate Ent.: album art that <span class="script">keeps giving</span>',
     plain_title="Alpha Primate Ent.: album art that keeps giving",
@@ -114,6 +192,7 @@ dict(
 ),
 dict(
     slug="dsi-nmtie-2026",
+    hero=dict(img="images/work/hero/dsi-nmtie-2026.webp", video="videos/hero/dsi-nmtie-2026.mp4", pos="60% 50%"),
     client="DSI at NMTIE 2026",
     title='DSI at NMTIE 2026: a high school gym you could <span class="script">walk into</span>',
     plain_title="DSI at NMTIE 2026: a high school gym you could walk into",
@@ -199,6 +278,7 @@ dict(
 ),
 dict(
     slug="gorman-industries",
+    hero=dict(img="images/work/hero/gorman-industries.webp", video="videos/hero/gorman-industries.mp4"),
     client="Gorman Industries",
     title='Gorman Industries: 75 years, <span class="script">realigned</span>',
     plain_title="Gorman Industries: 75 years, realigned",
@@ -278,6 +358,7 @@ dict(
 ),
 dict(
     slug="chesterton-academy",
+    hero=dict(img="images/work/hero/chesterton-academy.webp", video="videos/hero/chesterton-academy.mp4", pos="60% 45%"),
     client="Chesterton Academy of Albuquerque",
     title='Chesterton Academy: a brand film in <span class="script">two weeks</span>',
     plain_title="Chesterton Academy: a brand film in two weeks",
@@ -321,6 +402,7 @@ dict(
 ),
 dict(
     slug="valley-of-the-mills",
+    hero=dict(img="images/work/hero/valley-of-the-mills.webp", video="videos/hero/valley-of-the-mills.mp4", pos="65% 40%"),
     client="Valley of the Mills Association",
     title='Valley of the Mills: a tour becomes a <span class="script">movement</span>',
     plain_title="Valley of the Mills: a tour becomes a movement",
@@ -369,6 +451,7 @@ dict(
 ),
 dict(
     slug="houser-raspberry-ranch",
+    hero=dict(img="images/work/hero/houser-raspberry-ranch.webp", video="videos/hero/houser-raspberry-ranch.mp4"),
     client="Houser Raspberry Ranch",
     title='Houser Raspberry Ranch: a Mora Valley <span class="script">landmark</span>, rebuilt',
     plain_title="Houser Raspberry Ranch: a Mora Valley landmark, rebuilt",
@@ -418,6 +501,7 @@ dict(
 ),
 dict(
     slug="jerky-fixx",
+    hero=dict(img="images/work/jerky-fixx/final-hero.webp", pos="75% 50%"),
     client="Jerky Fixx",
     title='Jerky Fixx: a jerky website that <span class="script">erupts</span>',
     plain_title="Jerky Fixx: a jerky website that erupts",
@@ -484,6 +568,7 @@ dict(
 ),
 dict(
     slug="rio-rancho-events-center",
+    hero=dict(img="images/work/hero/rio-rancho-events-center.webp", video="videos/hero/rio-rancho-events-center.mp4", pos="65% 50%"),
     client="Rio Rancho Events Center",
     title='Rio Rancho Events Center: show graphics for the <span class="script">big</span> screens',
     plain_title="Rio Rancho Events Center: show graphics for the big screens",
@@ -545,6 +630,7 @@ dict(
 ),
 dict(
     slug="lumanta",
+    hero=dict(img="images/work/hero/lumanta.webp", video="videos/hero/lumanta.mp4", pos="60% 50%"),
     client="Lumanta",
     title='Lumanta: an immersive website for a <span class="script">mindful</span> app',
     plain_title="Lumanta: an immersive website for a mindful app",

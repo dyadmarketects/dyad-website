@@ -431,6 +431,21 @@ def build_index(posts):
 
 
 WORK_CSS = """
+  .cs-hero{ position:relative; overflow:hidden; isolation:isolate; background:var(--ink); color:#fff; min-height:clamp(440px,66vh,680px); display:flex; align-items:flex-end; box-sizing:border-box; }
+  .cs-hero .in{ position:relative; z-index:2; width:100%; max-width:1180px; }
+  .cs-hero h1{ max-width:820px; text-shadow:0 2px 24px rgba(10,10,10,.35); }
+  .cs-bg{ position:absolute; inset:0; z-index:0; overflow:hidden; background:var(--ink); }
+  .cs-bg img, .cs-bg video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:var(--hp,50% 50%); }
+  .cs-bg video{ opacity:0; transition:opacity .8s ease; } .cs-bg video.on{ opacity:1; }
+  .cs-hero::before{ content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+    background:linear-gradient(135deg, rgba(245,17,83,.55) 0%, rgba(189,110,201,.38) 45%, rgba(182,151,252,.18) 100%); mix-blend-mode:multiply; }
+  .cs-hero::after{ content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+    background:linear-gradient(90deg, rgba(10,10,10,.9) 0%, rgba(10,10,10,.74) 34%, rgba(10,10,10,.3) 68%, rgba(10,10,10,.08) 100%),
+               linear-gradient(0deg, rgba(10,10,10,.75) 0%, rgba(10,10,10,0) 45%); }
+  .cs-hero .btn.alt{ background:var(--pink-bg, #f51153); color:#fff; }
+  .cs-hero h1 .script{ color:var(--lime, #b6fd29); }
+  @media (max-width:800px){ .cs-hero{ min-height:clamp(460px,78vh,640px); }
+    .cs-hero::after{ background:linear-gradient(0deg, rgba(10,10,10,.92) 0%, rgba(10,10,10,.7) 55%, rgba(10,10,10,.35) 100%); } }
   .cs-hero .tags{ display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
   .cs-hero .tags span{ font-family:'Arian LT Light', sans-serif; font-size:11px; letter-spacing:.06em; text-transform:uppercase; border:1.5px solid currentColor; border-radius:20px; padding:5px 11px; }
   .cs-hero .btns{ display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
@@ -625,9 +640,24 @@ def work_reel(w):
                     f'<source src="/{v["src"]}" type="video/mp4"></video><figcaption>{esc(v.get("caption", v["label"]))}</figcaption></figure>')
     return ""
 
-WORK_JS = """<script>(function(){var vs=document.querySelectorAll('video[data-autoplay]');if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.preload='auto';});return;}
+WORK_JS = """<script>(function(){var rm=false;try{rm=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var hv=document.querySelector('.cs-bgv');if(hv&&!rm){hv.addEventListener('playing',function(){hv.classList.add('on');});
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(hv.preload==='none'){hv.preload='auto';hv.load();}var p=hv.play();if(p&&p.catch)p.catch(function(){});}else{hv.pause();}});}).observe(hv);}
+else{hv.preload='auto';hv.load();hv.play();}}})();</script>
+<script>(function(){var vs=document.querySelectorAll('video[data-autoplay]');if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.preload='auto';});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.preload==='none'){v.preload='auto';v.load();}var p=v.play();if(p&&p.catch)p.catch(function(){});}else{v.pause();}});},{rootMargin:'200px'});
 vs.forEach(function(v){io.observe(v);});})();</script>"""
+
+def work_hero_bg(w):
+    """Full-bleed hero: a still from the project (always) and an optional short muted loop on top.
+    The loop starts only when the hero is on screen, pauses off screen and never plays for reduced motion."""
+    h = w.get("hero") or {"img": w["image"]}
+    pos = f' style="--hp:{h["pos"]}"' if h.get("pos") else ""
+    out = f'  <div class="cs-bg" aria-hidden="true"{pos}><img src="/{h["img"]}" alt=""{dims(h["img"])} fetchpriority="high" decoding="async">'
+    if h.get("video"):
+        out += (f'<video class="cs-bgv" muted loop playsinline preload="none" poster="/{h["img"]}" tabindex="-1">'
+                f'<source src="/{h["video"]}" type="video/mp4"></video>')
+    return out + "</div>\n"
 
 def work_mockup(w):
     m = w.get("mockup")
@@ -686,7 +716,7 @@ def build_work():
         live_cta = (f'<a class="svc-cta" href="{live}" target="_blank" rel="noopener"><img src="/{w["logo"]}" alt=""{dims(w["logo"])}><span><small>{esc(w["client"])}</small><b>{esc(w["live_label"])} &#8599;</b></span></a>\n  ') if live else ""
         topbar = (f'<div class="lx-bar{" jx" if w.get("fx") == "jerky" else ""}"><span>{esc(w["client"])}, designed and built by DYAD</span><a href="{w["live_url"]}" target="_blank" rel="noopener">{esc(w["top_cta"])} &#8599;</a></div>\n') if w.get("top_cta") else ""
         body = work_fx_top(w) + topbar + f"""<section class="post-hero cs-hero{' has-mock' if w.get('mockup') else ''}">
-  <div class="in">
+{work_hero_bg(w)}  <div class="in">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/work/">Case studies</a> / <span aria-current="page">{esc(w['client'])}</span></nav>
     <h1>{w['title']}</h1>
     <div class="tags">{''.join(f'<span>{esc(t)}</span>' for t in w['tags'])}</div>
