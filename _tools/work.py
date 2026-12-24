@@ -43,8 +43,8 @@ dict(
              caption="Semaj The Monsta: reference photo and 3D character."),
         dict(src="images/work/alpha-primate/truth-photo-to-3d.webp", w=1288, h=800, alt="Reference photo of TRUTH in a green hoodie and sunglasses beside his seated 3D character",
              caption="TRUTH: reference photo and 3D character."),
-        dict(src="images/work/alpha-primate/paper-photo-to-cover.webp", w=1288, h=800, alt="A crumpled sheet of notebook paper on a wood floor beside the crumpled paper in the B+ Life cover",
-             caption="A crumpled sheet of notebook paper, and the paper on the B+ Life cover."),
+        dict(src="images/work/alpha-primate/paper-photo-to-cover.webp", w=1288, h=800, alt="A crumpled sheet of notebook paper on a wood floor beside the wrinkled red paper texture of the B+ Life background",
+             caption="The crumpled notebook paper Vince photographed, and the wrinkled texture it gave the B+ Life background."),
         dict(src="images/work/alpha-primate/pendant-photo-to-cover.webp", w=1288, h=800, alt="The Alpha Primate Entertainment pendant on a chain beside the gorilla's matching medallion on the B+ Life cover",
              caption="The Alpha Primate pendant, and the gorilla's medallion on the B+ Life cover."),
     ],
@@ -59,7 +59,7 @@ dict(
 <p>A lot of the label's peers and competition use AI prompts for their record designs. Alpha Primate's covers went a different way: built around the real artists, by a local artist and graphic designer.</p>
 
 <h2>Starting with the real artists</h2>
-<p>Vince went to the label's concert with his camera to catch the artists in action, and photographed each of them for reference. Those photos became rigged 3D characters of Ciryus The Modern Marvel, J-Dot, Semaj The Monsta and TRUTH.</p>
+<p>Vince went to one of the label's shows with his camera to catch the artists in action, and photographed each of them live. Those photos became rigged 3D characters of Ciryus The Modern Marvel, J-Dot, Semaj The Monsta and TRUTH.</p>
 <p>A rigged character is a 3D model with a skeleton inside, so it can be posed and animated like a digital puppet. That's what made the covers possible, and it's why the project keeps paying off long after release day.</p>
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:28px 0 30px">
 <figure style="margin:0"><video muted loop playsinline preload="none" data-autoplay poster="/images/work/alpha-primate/ciryus-3d-poster.webp" width="640" height="800" aria-label="Ciryus The Modern Marvel's 3D character in motion" style="display:block;width:100%;height:auto;border-radius:14px;background:#0a0a0a"><source src="/videos/alpha-primate-ciryus-3d.mp4" type="video/mp4"></video><figcaption>Ciryus The Modern Marvel</figcaption></figure>
@@ -69,8 +69,18 @@ dict(
 
 <h2>Building the covers</h2>
 <p>With the characters rigged, Vince posed each artist for the scene and built the rest in 3D: a model of the label's mascot, a gorilla wearing the Alpha Primate chain, plus additional 3D assets to fill out each scene. Then he brought everything into Photoshop to finish it by hand, with alpha channels, shadows, placed objects, type and graphic assets.</p>
-<p>"Risk" puts Ciryus on a tightrope above a downtown street, with J-Dot crouched behind him. "B+ Life" gathers Ciryus, Jdot Da Maniac and Semaj The Monsta around the gorilla.</p>
-<figure class="inline-img"><img src="/images/work/alpha-primate/covers.webp" alt="The Risk album cover with Ciryus on a tightrope over a downtown street, next to the B+ Life cover with three artists around a gorilla in an Alpha Primate chain" width="1600" height="800" loading="lazy" decoding="async"><figcaption>The "Risk" and "B+ Life" covers.</figcaption></figure>
+
+<figure class="inline-img"><img src="/images/work/alpha-primate/covers.webp" alt="The Risk album cover with Ciryus on a tightrope over a downtown street, next to the B+ Life cover with three artists around a gorilla in an Alpha Primate chain" width="1600" height="800" loading="lazy" decoding="async"><figcaption>"Risk" (left) and "B+ Life" (right).</figcaption></figure>
+
+<h2>The thinking behind the covers</h2>
+<p>Professional album art is more than placing objects, or a literal picture of the title. Every choice on these two covers carries meaning.</p>
+<h3>B+ Life</h3>
+<p>Discarded youth are always told they're not enough: a B+, even when they try their hardest. Alpha Primate resonates with that feeling, but there's a deeper knowing beneath the public scrutiny. You are enough. B+ Life is a movement of misfits who wear that grade with pride, with no interest in chasing society's A+.</p>
+<p>Take the failing grade, the F, out of LIFE and you're left with LI*E. Society's grade is a lie. We all exist within a spectrum of made up societal expectations, a made up simulation, like a video game. That's why the artists appear as 3D characters, built from photos shot live at one of their shows. Ciryus, Jdot Da Maniac and Semaj The Monsta gather around the gorilla.</p>
+<p>Even the background carries the idea. Its wrinkled texture came from a sheet of paper Vince crumpled up and photographed. Crumpled paper stands for the discarded and the counted out: the ideas tossed away during homework assignments because they didn't seem good enough for the mold of the classroom or the assignment.</p>
+<h3>Risk</h3>
+<p>A thinly strung tightrope emerges from the cityscape of downtown Albuquerque, and Ciryus The Modern Marvel balances along it into a blank abyss, with J-Dot crouched behind him.</p>
+<p>The cityscape is monotone, a nod to the known parts of our lives and the monotony of the routine we find ourselves in if we don't risk the leap into the unknown: growth, development, vulnerability and evolution. On the abyss side, the cover is half light and half dark, for the uncertainty, the positive and the negative, of bravely taking a leap of faith into the unknown.</p>
 
 <h2>A gift that keeps giving</h2>
 <p>Because the characters are rigged, they don't stop at the cover. The same models power animations for the label's social media and YouTube, projected visualizer loops for their live performances, and new social animations whenever the label needs them. Vince calls it a gift that keeps giving: it lets Alpha Primate build well beyond the record cover.</p>
