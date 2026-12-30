@@ -1090,7 +1090,7 @@ def build_service_blocks(posts):
         if mine:
             block = ('<section class="blk" style="padding-top:0"><div class="wrap">\n  <div class="kicker">From the blog</div><h2>'
                      + esc(s["name"]) + ' tips</h2>\n  <div class="posts">' + "".join(card(p) for p in mine)
-                     + '</div>\n  <p style="margin-top:18px"><a href="/blog/" style="color:#c40c43;font-weight:600">See all posts &rarr;</a></p>\n</div></section>\n')
+                     + '</div>\n  <p style="margin-top:18px"><a href="/blog/topic/' + svc + '" style="color:#c40c43;font-weight:600">See all ' + esc(s["name"]) + ' posts &rarr;</a></p>\n</div></section>\n')
         start, end = "<!--blog:latest-->", "<!--/blog:latest-->"
         if start not in t:
             anchor = '<section class="blk"><div class="wrap">\n  <div class="kicker">More services</div>'
