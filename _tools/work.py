@@ -16,6 +16,73 @@ The newest case study goes first; /work lists them in this order.
 
 WORK = [
 dict(
+    slug="dsi-linkedin",
+    hero=dict(img="images/work/hero/dsi-linkedin.webp", video="videos/hero/dsi-linkedin.mp4", pos="50% 45%"),
+    client="DSI on LinkedIn",
+    title='DSI on LinkedIn: over 3K followers who <span class="script">matter</span>',
+    plain_title="DSI on LinkedIn: over 3K followers who matter",
+    seo_title="B2B LinkedIn Growth Case Study | DSI Document Solutions",
+    description="As DSI's Marketing Manager, Vince grew its LinkedIn page from under 200 to over 3K followers in three years, with no paid ads, reaching real decision makers.",
+    service="social-media-marketing",
+    date="2027-01-01",
+    updated="2027-01-01",
+    image="images/dsi-linkedin-card.webp",
+    image_alt="DSI's LinkedIn company page showing 3K followers, over a photo of a DSI ribbon cutting with a proclamation",
+    tags=["LinkedIn", "B2B Social", "Audience Growth", "Content"],
+    videos=[],
+    gallery_kicker="Real people, real wins",
+    gallery_wide=True,
+    gallery=[
+        dict(src="images/work/dsi-linkedin/page-header.webp", w=823, h=472, alt="DSI, Document Solutions Inc. LinkedIn company page header with 3K followers highlighted",
+             caption="DSI's LinkedIn page the day it passed 3,000 followers."),
+        dict(src="images/work/dsi-linkedin/posts.webp", w=858, h=509, alt="Three recent posts on DSI's LinkedIn page, including an LED poster at an outdoor event and DSI's service vans then and now",
+             caption="Recent posts on DSI's page."),
+        dict(src="images/work/dsi-linkedin/ribbon-cutting.webp", w=1600, h=1067, alt="DSI team members and chamber ambassadors at a ribbon cutting, one holding a proclamation",
+             caption="A DSI ribbon cutting, proclamation in hand."),
+        dict(src="images/work/dsi-linkedin/christmas-team.webp", w=1600, h=1280, alt="The DSI team posing under a Christmas balloon arch in front of a wall of DSI logos",
+             caption="The DSI team under a wall of DSI logos."),
+        dict(src="images/work/dsi-linkedin/showroom-mixer.webp", w=1600, h=1066, alt="Guests at high top tables during an NM Spring Budget Workshop mixer in DSI's showroom",
+             caption="An NM Spring Budget Workshop mixer in DSI's showroom."),
+        dict(src="images/work/dsi-linkedin/showroom-overhead.webp", w=1200, h=800, alt="Overhead view of a crowded event in DSI's showroom, with printers and screens on display",
+             caption="A packed event in DSI's showroom, seen from above."),
+        dict(src="images/work/dsi-linkedin/street-food-institute.webp", w=1600, h=1200, alt="DSI team members in March to the Madness shirts posing with the Street Food Institute food truck crew",
+             caption="DSI's team with the Street Food Institute food truck, in March to the Madness shirts."),
+        dict(src="images/work/dsi-linkedin/game-night-mixer.webp", w=1600, h=1066, alt="Guests talking at tables during a crowded networking night",
+             caption="A packed networking night."),
+    ],
+    summary=[
+        "As DSI's Marketing Manager, Vince grew DSI's LinkedIn company page from under 200 followers to over 3K in three years, with no paid ads.",
+        "These aren't just any followers. They're decision makers in DSI's target industries, the people who have a say in buying its products.",
+        "Vince built the audience by hand with an outreach process he developed, and gave new followers a curated feed of real DSI people, customers and wins to land on.",
+    ],
+    body="""
+<h2>The starting point</h2>
+<p>When Vince took on <a href="https://www.dsinm.com" target="_blank" rel="noopener">DSI</a>'s LinkedIn as its Marketing Manager, the company page had under 200 followers. For a B2B office technology company, LinkedIn is where the buyers are, so a quiet page was a missed chance every day.</p>
+<p>Three years later, <a href="https://www.linkedin.com/company/dsinm" target="_blank" rel="noopener">DSI's LinkedIn page</a> has over 3K followers. There were no paid ads behind it.</p>
+
+<h2>Followers who matter</h2>
+<p>A big number means little if the wrong people are behind it. The goal was never followers for their own sake. It was intentional followers: decision makers in DSI's target markets and industries, the people who have a real say in purchasing DSI's products.</p>
+<p>That's the difference between an audience and a crowd. When DSI posts, it's landing in front of the people it actually wants to reach.</p>
+
+<h2>How it grew</h2>
+<p>Vince started by learning how LinkedIn really works: how the platform decides what people see, what earns engagement, how people interact there and what establishes credibility. Every platform has its own rules, and understanding them is half the work.</p>
+<p>Then he built DSI's audience by hand, with a hands on outreach process he developed to reach the right people one at a time. It's slow, deliberate work, and it's the reason the followers are the right ones. The specifics stay in house.</p>
+
+<h2>A place worth landing</h2>
+<p>Growth only sticks if there's something worth following. Vince created posts that give new followers a curated, relevant space to land: DSI's story told through its real people, customers and wins, from ribbon cuttings and showroom events to the team itself.</p>
+<p>Each post reaches beyond existing customers and shows who DSI is, how it serves and what it feels like to partner with it.</p>
+
+<h2>Why it matters</h2>
+<ul>
+  <li><strong>Credibility.</strong> When prospects, partners or potential hires look DSI up, they find an active, authentic, values driven company.</li>
+  <li><strong>Top of funnel.</strong> Every follower in a target industry is someone who knows DSI's name before a sales call ever happens.</li>
+  <li><strong>Recruiting.</strong> A living page helps the right people picture themselves on the team.</li>
+</ul>
+<p>Building brand recognition is a long game. Three years of steady work turned a page with under 200 followers into a key channel for DSI.</p>
+<p>Want a following built on the right people? <a href="/social-media-marketing">See our social media and content marketing services</a> or book a call below.</p>
+""",
+),
+dict(
     slug="dsi-ai-lunch-learn",
     hero=dict(img="images/work/hero/dsi-ai-lunch-learn.webp", video="videos/hero/dsi-ai-lunch-learn.mp4"),
     client="DSI AI Lunch & Learn",
